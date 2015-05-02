@@ -294,7 +294,7 @@ A Figura 21, mostra a tela onde é possível visualizar detalhes do histórico d
 
 <img src="http://s11.postimg.org/a5lvq9yg3/image.png" width="450" height="400">
 
-####* **Histórico**
+####* **Sistema de Recomendação**
 A Figura 22 mostra a tela de sistema de recomendação, onde o usuário faz uma pesquisa de uma decisão, padrão, tipo de padrão ou tipo de decisão. 
 
 <img src="http://s4.postimg.org/hyq08mut9/image.jpg" width="450" height="400">
