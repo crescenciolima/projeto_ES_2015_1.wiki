@@ -109,12 +109,80 @@ A Figura 4 representa a tela com todas as funcionalidades de adicionar um Grupo.
 
 <img src="http://s16.postimg.org/xkx1rff0l/image.png" width="450" height="400">
 
-**Nome:** Nesse campo, deve-se digitar o nome do grupo.
-**Permissões disponíveis:** Seleciona a permissão desejada.
-**Escolher todos:** Escolhe todas as permissões.
-**Remover todos:** Remove todas as permissões.
-**Salvar e adicionar outro (a):** Salva o grupo e adiciona um outro.
-**Salvar e continuar editando:** Salva e continua inserindo permissões
+**Nome:** Nesse campo, deve-se digitar o nome do grupo.<br/>
+**Permissões disponíveis:** Seleciona a permissão desejada.<br/>
+**Escolher todos:** Escolhe todas as permissões.<br/>
+**Remover todos:** Remove todas as permissões.<br/>
+**Salvar e adicionar outro (a):** Salva o grupo e adiciona um outro.<br/>
+**Salvar e continuar editando:** Salva e continua inserindo permissões.<br/>
 
+####* **Usuário**
+A Figura 5 traz a tela que possui as funcionalidades dos usuários.
 
+<img src="http://s11.postimg.org/l49i40zvn/image.png" width="450" height="400">
+
+**Adicionar user:** Nessa opção é chamada uma tela para inserir um novo usuário.<br/>
+**Campo de busca:** Nesse campo deve ser inserido o que deseja buscar, e selecionar submit.<br/>
+**Ação:** Nesse combo box é possível selecionar o que se desejar fazer com os usuários existentes. Por exemplo: Remover os Usuários Selecionados.<br/>
+
+####* **Adicionar Usuário**
+
+A Figura 6 mostra a tela com as funcionalidades de adicionar o grupo.
+
+<img src="http://s17.postimg.org/f3i3x7ocf/image.png" width="450" height="400">
+
+**Nome:** Nesse campo, deve-se digitar o nome do usuário.<br/>
+**Senha:** Insere a senha do usuário a ser cadastrado.<br/>
+**Confirmação de senha:** Insere novamente a senha do usuário.<br/>
+**Salvar e adicionar outro:** Salva o usuário e adiciona um outro.<br/>
+**Salvar e continuar editando:** Salva e continua inserindo usuários.<br/>
+
+####* **Decisões**
+
+A Figura 7 informa as funcionalidades das decisões.
+
+<img src="http://s4.postimg.org/zdn08b98d/image.png" width="450" height="400">
+
+**Adicionar Decisão:** Nessa opção é chamada uma tela para inserir uma nova decisão.<br/>
+**Campo de busca:** Nesse campo deve ser inserido o que deseja buscar, e selecionar submit.<br/>
+**Ação:** Nesse combo box é possível selecionar o que se desejar fazer com as decisões existentes. Por exemplo: Remover as Decisões Selecionadas.<br/>
+
+####* **Adicionar Decisão**
+
+As Figura 8 e 9 representam as telas com os campos para adicionar uma nova Decisão. 
+
+<img src="http://s14.postimg.org/hq8a2y8f5/image.png" width="450" height="400">
+
+<img src="http://s7.postimg.org/8cl9wimgr/image.png" width="450" height="400">
+
+**Nome:** Nesse campo, deve-se digitar o nome da decisão.<br/>
+**Descrição:** Nesse campo, deve-se adicionar uma descrição à decisão.<br/>
+**Objetivo:** Nesse campo, deve-se adicionar algo que se pretende alcançar para resolver as necessidades do cliente.<br/>
+**Contexto:** Nesse campo, deve-se adicionar uma relação entre o texto e a situação em que ocorre.<br/>
+**Motivação:** Nesse campo, deve-se adicionar os motivos que vão impulsionar os usuários a atingirem os objetivos descritos anteriormente.<br/>
+**Tipo de Decisão:** Nesse combo box é possível selecionar, o Tipo de Decisão ao qual essa nova decisão será associada.<br/>
+**Escopo:** Nesse campo, deve-se registrar as preocupações transversais que abrangem grandes partes do sistema, e em decisões executivas, que devem, por exemplo, especificar quais etapas do processo de desenvolvimento devem usar tais metodologias.<br/>
+**Hipótese:** Nesse campo, deve-se indicar quais as hipóteses que ajudam a dar forma à decisão.<br/>
+**Restrições:** Nesse campo, deve-se especificar quaisquer restrições do ambiente que auxiliaram a dar forma à decisão. Por exemplo: padrões disponíveis.<br/>
+**Alternativas:** Nesse campo, deve-se descrever brevemente as alternativas de projeto de arquitetura consideradas e por que foram rejeitadas.<br/>
+**Implicações:** Nesse campo, deve-se indicar quais as consequências de projeto ao tomar a decisão. Como a resolução afeta outras questões do projeto arquitetural? A resolução irá restringir o projeto de alguma forma?<br/>
+**Decisões Relacionadas:** Nessa lista, deve-se selecionar quais outras decisões documentadas estão relacionadas com a atual decisão.<br/>
+**Necessidades:** Nesse campo, deve-se informar que outros requisitos estão relacionados com essa decisão.<br/>
+**Notas:** Nesse campo, deve-se fazer referência a qualquer observações feitas pela equipe ou outra documentão utilizada para tomar a decisão.<br/>
+**Estado:** Nesse combo box é possível selecionar em qual estado se encontra a decisão. São eles: Sugerido, Revisado, Aprovado e Rejeitado.<br/>
+**Categoria:** Nesse campo, deve-se especificar a categoria de projeto que o problema e a resolução tratam. Por exemplo: projeto de dados e integração.<br/>
+**Padrão utilizado:** Nessa lista, deve-se selecionar quais outros padrões documentados serão utilizados nessa decisão.<br/>
+**Salvar e adicionar outro (a):** Salva a decisão e adiciona um outro.<br/>
+**Salvar e continuar editando:** Salva e continua inserindo as decisões.<br/>
+**Salvar:** Este botão serve para você salvar a nova Decisão.<br/>
+
+####* **Padrões**
+
+A Figura 9 informa as funcionalidades de padrões.
+
+<img src="http://s17.postimg.org/g728968zj/image.png" width="450" height="400">
+
+**Adicionar Padrão:** Este botão serve para redirecionar para uma nova tela onde é possível adicionar um Padrão.<br/>
+**Ação:** Nesse combo box é possível selecionar o que se desejar fazer com os tipos de decisões existentes. Por exemplo: Remover os Padrões Selecionados.<br/>
+**Salvar:** Este botão serve salvar as alterações feitas.<br/>
 
