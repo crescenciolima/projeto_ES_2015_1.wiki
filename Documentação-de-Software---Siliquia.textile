@@ -39,7 +39,7 @@ Palavras-chave: Decisões Arquiteturais, Engenharia de Software, Auxiliar, Ferra
 
 ***
 
-### INTRODUÇÃO
+### 1. INTRODUÇÃO
 Eng é uma ferramenta que auxilia no processo de TDA (Tomadas de Decisões Arquiteturais).
 
 #####1.1 Do que se trata a Eng?
@@ -72,3 +72,4 @@ Sistema deve permitir o cadastro dos atributos das decisões arquiteturais: Cód
 
 Sistema deve permitir a inclusão de imagem ao padrão: Seja possível incluir diagramas UML por exemplo. 
 
+### 2. PROTÓTIPOS E FUNCIONALIDADES DO SOFTWARE
