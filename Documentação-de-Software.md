@@ -41,11 +41,11 @@ Figura 21 - Histórico..........................................................
 ### 1. INTRODUÇÃO
 Eng é uma ferramenta que auxilia no processo de TDA (Tomadas de Decisões Arquiteturais).
 
-1.1 Do que se trata a Eng?<br/>
+_1.1 Do que se trata a Eng?_<br/>
 A Eng irá auxiliar no processo de tomadas de decisões arquiteturais.<br/>
 Ela descreve parte do design, onde essa descrição pode: ditar a existência ou inexistência de partes do sistema, especificar propriedades que, durante a construção, partes do sistema devem satisfazer, ou citar técnicas que devem ser seguidas durante a construção de partes do sistema. 
 
-1.2 Levantamento da “Eng”<br/>
+_1.2 Levantamento da “Eng”_<br/>
 Abaixo, seguem os requisitos do sistema:
 
 O sistema deve permitir cadastro dos tipos de decisões arquiteturais: Deve ser armazenado o nome, o id, e a classificação das Decisões arquiteturais existenciais (e não-existenciais), Decisões arquiteturais de propriedades, e Decisões arquiteturais executiva. <br/>
