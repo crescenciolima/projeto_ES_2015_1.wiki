@@ -187,3 +187,62 @@ A Figura 10 informa as funcionalidades de padrões.
 **Salvar:** Este botão serve salvar as alterações feitas.<br/>
 
 ####* **Adicionar Padrão**
+
+Nas Figuras 11 e 12 são apresentados os campos para adicionar um novo Padrão.
+
+<img src="http://s14.postimg.org/tdfd0sen5/image.png" width="450" height="400">
+
+<img src="http://s29.postimg.org/qst2z46jb/image.png" width="450" height="400">
+
+**Nome:** Nesse campo, deve-se digitar o nome do padrão.<br/>
+**Aliase:** Nesse campo, deve-se adicionar um endereço de e-mail.<br/>
+**Contexto:** Nesse campo, deve-se adicionar uma relação entre o texto e a situação em que ocorre.<br/>
+**Problemas:** Nesse campo, deve-se adicionar os problemas de projeto da arquitetura que devem ser tratados.<br/>
+**Vantagens:** Nesse campo, deve-se adicionar as vantagens de se utilizar esse padrão.<br/>
+**Desvantagens:** Nesse campo, deve-se adicionar as desvantagens de se utilizar esse padrão.<br/>
+**Aplicabilidade:** Nesse campo, deve-se adicionar qual a utilidade do padrão.<br/>
+**Referência:** Nesse campo, deve-se adicionar alguma outra documentação utilizada na criação desse padrão.<br/>
+**Padrões Relacionados:** Nessa lista, deve-se selecionar quais outros padrões documentados estão relacionados com o atual padrão.<br/>
+**Tipo de Padrão:** Nesse combo box é possível selecionar, o Tipo de Padrão ao qual esse novo padrão será associado.<br/>
+**Imagem – Escolher arquivo:** Esse botão direciona o usuário para imagens. Onde é possível inserir uma imagem ao Padrão.<br/>
+**Salvar e adicionar outro (a):** Salva o padrão e adiciona um outro.<br/>
+**Salvar e continuar editando:** Salva e continua inserindo os padrões.<br/>
+**Salvar:** Este botão serve para você salvar o novo padrão.<br/>
+
+####* **Tipos de decisões**
+
+A Figura 13 informa as funcionalidades de tipos de decisões.
+
+<img src="http://s2.postimg.org/ww1bswlhl/image.png" width="450" height="400">
+
+**Adicionar Tipo de Decisão:** Este botão serve para redirecionar para uma nova tela onde é possível adicionar o nome do tipo de decisão.<br/>
+**Ação:** Nesse combo box é possível selecionar o que se desejar fazer com os tipos de decisões existentes. Por exemplo: Remover os tipos de Decisões Selecionados.<br/>
+**Salvar:** Este botão serve salvar as alterações feitas.<br/> 
+
+
+####* **Adicionar Tipo de decisão**
+
+A Figura 14 informa as funcionalidades de tipos de decisões.
+
+<img src="http://s11.postimg.org/4b1vwakyr/image.png" width="450" height="400">
+
+**Nome:** Nesse campo, deve-se digitar o nome do tipo de decisão.<br/>
+**Salvar e adicionar outro (a):** Salva o tipo de decisão e adiciona um outro.<br/>
+**Salvar e continuar editando:** Salva e continua inserindo os tipos de decisões.<br/> 
+**Salvar:** Este botão serve para você salvar o novo tipo de decisão.<br/> 
+
+####* **Tipo de Padrões**
+
+A Figura 15 informa as funcionalidades de tipos de padrões adicionados.
+
+<img src="http://s1.postimg.org/j12nm9k4f/image.png" width="450" height="400">
+
+**Adicionar Tipo de Padrão:** Este botão serve para redirecionar para uma nova tela onde é possível adicionar o nome do tipo de padrão.<br/>
+**Ação:** Nesse combo box é possível selecionar o que se desejar fazer com os tipos de padrões existentes. Por exemplo: Remover os tipos de Padrões Selecionados.<br/>
+**Salvar:** Este botão serve salvar as alterações feitas.<br/>
+
+####* **Adicionar Tipo de Padrão**
+
+A Figura 16 mostra a tela onde é possível adicionar os tipos de padrões.
+
+<img src="http://s13.postimg.org/afrc0balj/image.png" width="450" height="400">
