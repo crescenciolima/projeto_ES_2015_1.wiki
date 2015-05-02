@@ -302,7 +302,7 @@
 **** 
 ##### 6. test_pesquisa_tipodecisao
 ##### Fluxo Básico
-* **1:** É feita uma requisição GET com o termo da pesquisa e o tipo de pesquisa(padrao) / **RESULTADO ESPERADO:** É retornada uma resposta com o código de status 200(OK).
+* **1:** É feita uma requisição GET com o termo da pesquisa e o tipo de pesquisa(tipo de decisao) / **RESULTADO ESPERADO:** É retornada uma resposta com o código de status 200(OK).
 
 ***
 
