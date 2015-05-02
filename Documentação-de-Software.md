@@ -4,7 +4,7 @@ O objetivo deste manual é descrever detalhadamente cada recurso da ferramenta E
 
 Palavras-chave: Decisões Arquiteturais, Engenharia de Software, Auxiliar, Ferramenta.
 
-*****
+***
 
 ### LISTA DE FIGURAS
 Figura 1 - Tela de Login e Senha................................................8<br/>
@@ -51,11 +51,11 @@ _1.2 Levantamento da “Eng”_
 
 Abaixo, seguem os requisitos do sistema:
 
-O sistema deve permitir cadastro dos tipos de decisões arquiteturais: Deve ser armazenado o nome, o id, e a classificação das Decisões arquiteturais existenciais (e não-existenciais), Decisões arquiteturais de propriedades, e Decisões arquiteturais executiva.
+=O sistema deve permitir cadastro dos tipos de decisões arquiteturais:= Deve ser armazenado o nome, o id, e a classificação das Decisões arquiteturais existenciais (e não-existenciais), Decisões arquiteturais de propriedades, e Decisões arquiteturais executiva.
 
-O sistema deve permitir o cadastro de padrões arquiteturais: Seja armazenado nome do padrão, aliase (nome alternativo), contexto, problema, vantagens, desvantagens, aplicabilidade, tipo, padrões relacionados, referência e imagem. 
+=============O sistema deve permitir o cadastro de padrões arquiteturais:============= Seja armazenado nome do padrão, aliase (nome alternativo), contexto, problema, vantagens, desvantagens, aplicabilidade, tipo, padrões relacionados, referência e imagem. 
 
-O sistema deve permitir o gerenciamento das decisões arquiteturais: O CRUD seja realizada pela view admin.
+-------------O sistema deve permitir o gerenciamento das decisões arquiteturais:------------- O CRUD seja realizada pela view admin.
 
 O sistema deve permitir cadastro de usuário: Seja armazenado login e senha do usuário para que o mesmo possa gerenciar as decisões arquiteturais. 
 
