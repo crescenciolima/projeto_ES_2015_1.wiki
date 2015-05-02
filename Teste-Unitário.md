@@ -317,7 +317,7 @@
 ***
 
 ##### FLUXO ALTERNATIVO
-* **1:** Não é esperado um fluxo alternativo pois o framework django já faz o tratamento de exceções para a pesquisa./ **RESULTADO ESPERADO:** -
+* **1:** Não é esperado um fluxo alternativo pois o framework django já faz o tratamento de exceções./ **RESULTADO ESPERADO:** -
 
 **** 
 ##### 8. test_pesquisa_tipopadrao
@@ -338,7 +338,7 @@
 ***
 
 ##### FLUXO ALTERNATIVO
-* **1:** Não é esperado um fluxo alternativo pois o framework django já faz o tratamento de exceções para a pesquisa./ **RESULTADO ESPERADO:** -
+* **1:** Não é esperado um fluxo alternativo pois o framework django já faz o tratamento de exceções./ **RESULTADO ESPERADO:** -
 
 ***
 ### Resultado do Teste
