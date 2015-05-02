@@ -4,7 +4,7 @@ O objetivo deste manual é descrever detalhadamente cada recurso da ferramenta E
 
 Palavras-chave: Decisões Arquiteturais, Engenharia de Software, Auxiliar, Ferramenta.
 
-***
+*****
 
 ### LISTA DE FIGURAS
 Figura 1 - Tela de Login e Senha................................................8<br/>
