@@ -53,9 +53,9 @@ Abaixo, seguem os requisitos do sistema:
 
 =O sistema deve permitir cadastro dos tipos de decisões arquiteturais:= Deve ser armazenado o nome, o id, e a classificação das Decisões arquiteturais existenciais (e não-existenciais), Decisões arquiteturais de propriedades, e Decisões arquiteturais executiva.
 
-=============O sistema deve permitir o cadastro de padrões arquiteturais:============= Seja armazenado nome do padrão, aliase (nome alternativo), contexto, problema, vantagens, desvantagens, aplicabilidade, tipo, padrões relacionados, referência e imagem. 
+O sistema deve permitir o cadastro de padrões arquiteturais: Seja armazenado nome do padrão, aliase (nome alternativo), contexto, problema, vantagens, desvantagens, aplicabilidade, tipo, padrões relacionados, referência e imagem. 
 
--------------O sistema deve permitir o gerenciamento das decisões arquiteturais:------------- O CRUD seja realizada pela view admin.
+O sistema deve permitir o gerenciamento das decisões arquiteturais: O CRUD seja realizada pela view admin.
 
 O sistema deve permitir cadastro de usuário: Seja armazenado login e senha do usuário para que o mesmo possa gerenciar as decisões arquiteturais. 
 
@@ -96,7 +96,7 @@ A Figura 2 apresenta a tela com todas as funcionalidades do sistema. Ao selecion
 **Tipos de decisões:** Nessa opção é chamada a tela para adicionar ou modificar um tipo de decisão.<br/>
 **Tipos de padrões:** Nessa opção é chamada a tela para adicionar ou modificar um tipo de padrão.<br/>
 
-####* **Grupos**
+* #### **Grupos**
 
 A Figura 3 traz a tela que possui as funcionalidades dos grupos.
 
