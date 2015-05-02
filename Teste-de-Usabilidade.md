@@ -29,7 +29,7 @@
 ###Experiência dos usuários
 ######O sistema atendeu as necessidades do usuário respondendo todas as solicitações, evitando ambiguidade e de fácil uso.
 ######Em pouco tempo o usuário consegue aprender a usar o sistema devido a sua simples interface e layout intuitivo. Porém algumas dicas a seguir deveriam ser tomadas em consideração:
- * No tipo de decisão deveria conter alguns exemplos no momento da adição.
- * No tipo de padrão deveria conter alguns exemplos no momento da adição.
- * O botão “Apagar” deveria estar melhor localizado, estando por exemplo na parte superior a direita.
- * Ao selecionar a opção “limpar”, na opção de imagem, o arquivo poderia ser excluído no momento de escolha de outro arquivo evitando salvar a edição sem precisar entrar no modo edição, novamente, para acrescentar outra imagem.
+###### • No tipo de decisão deveria conter alguns exemplos no momento da adição.
+###### • No tipo de padrão deveria conter alguns exemplos no momento da adição.
+###### • O botão “Apagar” deveria estar melhor localizado, estando por exemplo na parte superior a direita.
+###### • Ao selecionar a opção “limpar”, na opção de imagem, o arquivo poderia ser excluído no momento de escolha de outro arquivo evitando salvar a edição sem precisar entrar no modo edição, novamente, para acrescentar outra imagem.
