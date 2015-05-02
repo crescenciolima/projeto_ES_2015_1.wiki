@@ -83,7 +83,7 @@ A Figura 1 mostra a tela inicial do sistema. Para ter acesso ao mesmo é necess�
 **Username:** Nesse campo você deve informar o seu login.<br/>
 **Senha:** Nesse campo deve ser informado a senha.
 
-####* **Tela Inicial**
+#### * **Tela Inicial**
 
 A Figura 2 apresenta a tela com todas as funcionalidades do sistema. Ao selecionar uma opção dessa tela, será direcionado para outra tela específica da funcionalidade selecionada.
 
