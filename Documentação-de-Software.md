@@ -7,7 +7,7 @@ Palavras-chave: Decisões Arquiteturais, Engenharia de Software, Auxiliar, Ferra
 ***
 
 ### LISTA DE FIGURAS
-Figura 1 - Tela de Login e Senha...............................................8<br/>
+Figura 1 - Tela de Login e Senha................................................8<br/>
 Figura 2 - Tela Inicial...................................................................9<br/>
 Figura 3 - Grupo.........................................................................10<br/>
 Figura 4 - Adicionar Grupo.........................................................11<br/>
@@ -32,9 +32,9 @@ Figura 21 - Histórico..........................................................
 
 ### SUMÁRIO
 1. INTRODUÇÃO..............................................................................6<br/>
- 1.1 Do que se trata a "Eng"?.....................................................6<br/>
- 1.2 Levantamento Da “Eng”...........................................................6<br/>
-2. PROTÓTIPOS E FUNCIONALIDADES DO SOFTWARE............7<br/>
+ 1.1 Do que se trata a "Eng"?.............................................................6<br/>
+ 1.2 Levantamento Da “Eng”.............................................................6<br/>
+2. PROTÓTIPOS E FUNCIONALIDADES DO SOFTWARE...............7<br/>
 
 ***
 
