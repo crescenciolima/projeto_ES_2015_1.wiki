@@ -178,7 +178,7 @@ As Figura 8 e 9 representam as telas com os campos para adicionar uma nova Decis
 
 ####* **Padrões**
 
-A Figura 9 informa as funcionalidades de padrões.
+A Figura 10 informa as funcionalidades de padrões.
 
 <img src="http://s17.postimg.org/g728968zj/image.png" width="450" height="400">
 
@@ -186,3 +186,4 @@ A Figura 9 informa as funcionalidades de padrões.
 **Ação:** Nesse combo box é possível selecionar o que se desejar fazer com os tipos de decisões existentes. Por exemplo: Remover os Padrões Selecionados.<br/>
 **Salvar:** Este botão serve salvar as alterações feitas.<br/>
 
+####* **Adicionar Padrão**
