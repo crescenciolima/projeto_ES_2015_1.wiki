@@ -4,7 +4,7 @@
 ***
 
 ### Apresentação
-######Esse documento tem por objetivo apresentar e analisar os resultados do teste de usabilidade do projeto da equipe Siliqua. Vale ressaltar que serão testadas as funcionalidades do sistema, focando principalmente na inserção, consulta, e exclusão, levando em consideração a experiência do usuário, a consistência da interface, e o layout.
+######Esse documento tem por objetivo apresentar e analisar os resultados do teste de usabilidade do projeto da equipe Siliqua. Vale ressaltar que serão testadas as funcionalidades do sistema, focando principalmente na inserção, consulta, e exclusão, levando em consideração a experiência do usuário, a consistência da interface e o layout.
 
 ***
 
