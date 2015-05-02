@@ -51,7 +51,7 @@ _1.2 Levantamento da “Eng”_
 
 Abaixo, seguem os requisitos do sistema:
 
-=O sistema deve permitir cadastro dos tipos de decisões arquiteturais:= Deve ser armazenado o nome, o id, e a classificação das Decisões arquiteturais existenciais (e não-existenciais), Decisões arquiteturais de propriedades, e Decisões arquiteturais executiva.
+O sistema deve permitir cadastro dos tipos de decisões arquiteturais: Deve ser armazenado o nome, o id, e a classificação das Decisões arquiteturais existenciais (e não-existenciais), Decisões arquiteturais de propriedades, e Decisões arquiteturais executiva.
 
 O sistema deve permitir o cadastro de padrões arquiteturais: Seja armazenado nome do padrão, aliase (nome alternativo), contexto, problema, vantagens, desvantagens, aplicabilidade, tipo, padrões relacionados, referência e imagem. 
 
