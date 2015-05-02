@@ -1,4 +1,4 @@
-###RESUMO
+### RESUMO
 O objetivo deste manual é descrever detalhadamente cada recurso da ferramenta Eng  a qual irá auxiliar no processo de TDA (Tomadas de Decisões Arquiteturais).
 
 
@@ -32,8 +32,8 @@ Figura 21 - Histórico..........................................................
 
 ### SUMÁRIO
 1. INTRODUÇÃO..............................................................................6<br/>
-1.1 DO QUE SE TRATA A ENG?.....................................................6<br/>
-1.2 Levantamento Da “Eng”...........................................................6<br/>
+ 1.1 DO QUE SE TRATA A ENG?.....................................................6<br/>
+ 1.2 Levantamento Da “Eng”...........................................................6<br/>
 2. PROTÓTIPOS E FUNCIONALIDADES DO SOFTWARE............7<br/>
 
 ***
