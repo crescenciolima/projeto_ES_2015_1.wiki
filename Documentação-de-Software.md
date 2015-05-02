@@ -96,7 +96,7 @@ A Figura 2 apresenta a tela com todas as funcionalidades do sistema. Ao selecion
 **Tipos de decisões:** Nessa opção é chamada a tela para adicionar ou modificar um tipo de decisão.<br/>
 **Tipos de padrões:** Nessa opção é chamada a tela para adicionar ou modificar um tipo de padrão.<br/>
 
-* #### **Grupos**
+####* **Grupos**
 
 A Figura 3 traz a tela que possui as funcionalidades dos grupos.
 
