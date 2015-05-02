@@ -1,5 +1,5 @@
 ### RESUMO
-##### O objetivo deste manual é descrever detalhadamente cada recurso da ferramenta Eng  a qual irá auxiliar no processo de TDA (Tomadas de Decisões Arquiteturais).
+O objetivo deste manual é descrever detalhadamente cada recurso da ferramenta Eng  a qual irá auxiliar no processo de TDA (Tomadas de Decisões Arquiteturais).
 
 
 Palavras-chave: Decisões Arquiteturais, Engenharia de Software, Auxiliar, Ferramenta.
@@ -36,3 +36,8 @@ Palavras-chave: Decisões Arquiteturais, Engenharia de Software, Auxiliar, Ferra
 ######1.1 DO QUE SE TRATA A ENG?.....................................................6
 ######1.2 Levantamento Da “Eng”...........................................................6
 #####2. PROTÓTIPOS E FUNCIONALIDADES DO SOFTWARE............7
+
+***
+
+### INTRODUÇÃO
+Eng é uma ferramenta que auxilia no processo de TDA (Tomadas de Decisões Arquiteturais).
