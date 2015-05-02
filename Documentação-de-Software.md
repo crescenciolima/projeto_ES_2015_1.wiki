@@ -293,3 +293,11 @@ Na Figura 20, é apresentada uma tela, onde é possível visualizar os detalhes 
 A Figura 21, mostra a tela onde é possível visualizar detalhes do histórico de alterações dos itens cadastrados no sistema. Pode-se ver o que foi alterado e qual usuário fez as modificações.
 
 <img src="http://s11.postimg.org/a5lvq9yg3/image.png" width="450" height="400">
+
+####* **Histórico**
+A Figura 22 mostra a tela de sistema de recomendação, onde o usuário faz uma pesquisa de uma decisão, padrão, tipo de padrão ou tipo de decisão. 
+
+<img src="http://s4.postimg.org/hyq08mut9/image.jpg" width="450" height="400">
+
+O sistema irá retornar o resultado da pesquisa. Ao clicar para ver os detalhes da determinada pesquisa, no fim da página será mostrada uma lista com algumas recomendações. 
+Tais recomendações são feitas de acordo o numero de click daquele documento, e o com o tipo da pesquisa. Por exemplo, se o usuário fizer uma pesquisa de determinado padrão, serão mostrado os padrões mais visualizados, se fizer por uma decisão, será mostrado a decisão mais visualizada.
