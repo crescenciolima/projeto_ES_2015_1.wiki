@@ -246,3 +246,48 @@ A Figura 15 informa as funcionalidades de tipos de padrões adicionados.
 A Figura 16 mostra a tela onde é possível adicionar os tipos de padrões.
 
 <img src="http://s13.postimg.org/afrc0balj/image.png" width="450" height="400">
+
+**Nome:** Nesse campo, deve-se digitar o nome do tipo de padrão.<br/>
+**Salvar e adicionar outro (a):** Salva o tipo de padrão e adiciona um outro.<br/>
+**Salvar e continuar editando:** Salva e continua inserindo os tipos de padrões.<br/>
+**Salvar:** Este botão serve para você salvar o novo tipo de padrão.<br/>
+
+####* **Acesso do sistema pelo usuário**
+
+A Figura 17, apresenta o sistema após o usuário realizar o login.
+
+<img src="http://s11.postimg.org/5v77uotcz/image.png" width="450" height="400">
+
+**Pesquisar:** Ao clicar nesse botão é possível ir para uma outra página com interface de pesquisa.<br/>
+
+####* **Tela de Pesquisa**
+
+Na Figura 18 é apresentado uma tela onde é possível realizar a pesquisa de um determinado item.
+
+<img src="http://s8.postimg.org/6g7spunhx/image.png" width="450" height="400">
+
+**Digite um termo para buscar...:** Nesse campo deve ser preenchido com o item que se deseja pesquisar.<br/>
+**Decisão, Padrão, Tipo de Decisão, Tipo de Padrão:** Nesse radio deve ser escolhido um único item para especificar o tipo de item que será pesquisado.<br/>
+**Pesquisar:** Ao clicar nesse botão, o sistema irá para outra página com resultado da pesquisa.<br/>
+
+####* **Resultado da Pesquisa**
+
+A Figura 19 mostra a tela após feita a pesquisa, aparecerá o resultado dos registros encontrados. 
+
+<img src="http://s29.postimg.org/6nzitncpj/image.png" width="450" height="400">
+
+**Nome:** Ao clicar no nome o sistema irá carregar outra tela com detalhes da decisão encontrada.<br/>
+
+####* **Detalhes da Pesquisa**
+Na Figura 20, é apresentada uma tela, onde é possível visualizar os detalhes de uma determinada pesquisa.
+
+<img src="http://s14.postimg.org/8khjq4bhd/image.png" width="450" height="400">
+ 
+**Gerar PDF:** Ao clicar nesse botão, automaticamente o sistema iniciará o download do item pesquisado em um documento em formato *pdf.
+**Histórico:** Caso o usuário queira visualizar o histórico de alterações ele pode clicar nesse botão que irá para uma tela com os detalhes.
+
+####* **Histórico**
+A Figura 21, mostra a tela onde é possível visualizar detalhes do histórico de alterações dos itens cadastrados no sistema. Pode-se ver o que foi alterado e qual usuário fez as modificações.
+
+<img src="http://s11.postimg.org/a5lvq9yg3/image.png" width="450" height="400">
+
