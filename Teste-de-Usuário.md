@@ -877,3 +877,39 @@ que o campo é obrigatório.
 
 ### Data do Teste
 * 21/04/2015
+
+***
+
+***
+# SISTEMA: SILIQUA
+#### MÓDULO: SISTEMA DE RECOMENDAÇÃO.
+#### OBJETIVO: Testar as funcionalidades ligadas as views do sistema.
+##### CASO DE TESTE N – 01 –  Sistema de recomendação.
+###### CASO DE TESTE DESCRIÇÃO: Visualizar as recomendações.
+###### CONDIÇÃO INICIAL: Ter um usuário cadastrado.
+
+**** 
+##### Fluxo Básico
+* **1:**Digite um termo de busca, selecione uma das opções de arquivos e clique no botão “Pesquisar”.  / **RESULTADO ESPERADO:** Mensagem do sistema informando que foram encontrados n registros e abaixo será listado os itens encontradas.
+* **2:** Selecione um item./ **RESULTADO ESPERADO:** O item será expandido, mostrando as informações cadastradas no mesmo.
+* **3:** Vá para o fim da página./ **RESULTADO ESPERADO:** Será exibido e recomendado os seis documentos mais visualizados e que tenham relação com o documento expandido.
+
+***
+
+##### FLUXO ALTERNATIVO
+* **1:** Repita os passos de 1 a 3 com usuário normal. / **RESULTADO ESPERADO:** Será esperado o mesmo comportamento descrito anteriormente.
+* **2:** Repita os passos de 1 a 3 com usuário normal. / **RESULTADO ESPERADO:** Não será exibido nenhuma recomendação se o documento expandido for o único do conjunto de categorias.
+
+***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 0601
+
+### Data do Teste
+* 02/05/2015
