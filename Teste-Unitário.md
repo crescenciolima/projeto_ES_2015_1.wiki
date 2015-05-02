@@ -300,7 +300,7 @@
 * **1:** Não é esperado um fluxo alternativo pois o framework django já faz o tratamento de exceções para a pesquisa./ **RESULTADO ESPERADO:** -
 
 **** 
-##### 6. test_pesquisa_padrao
+##### 6. test_pesquisa_tipodecisao
 ##### Fluxo Básico
 * **1:** É feita uma requisição GET com o termo da pesquisa e o tipo de pesquisa(padrao) / **RESULTADO ESPERADO:** É retornada uma resposta com o código de status 200(OK).
 
