@@ -7,7 +7,7 @@ Esse documento visa explicar o funcionamento da aplicação desenvolvida pelos a
 
 
 
-1.**Tela 1**
+>**Tela 1**
 
 Na tela inicial, temos as duas opções de tipos documentos gerados pela aplicação. O primeiro botão, leva a uma tela de cadastro de documento de modelo de arquitetura e o segundo possibilita o cadastro de um documento de relatório de arquitetura e avaliação. Na outra parte da tela, contaremos com um histórico de documentos já desenvolvidos.
 
@@ -15,7 +15,7 @@ Na tela inicial, temos as duas opções de tipos documentos gerados pela aplica�
 
 
 
-2.**Tela 2**
+>**Tela 2**
 
 Nesta tela é apresentado a criação do documento de Modelo de Arquitetura, conforme solicitado pelo Professor da disciplina. Nela estão presentes as informações do documento, como: o nome, a introdução, os drives arquitetônicos, que conterá uma descrição das características funcionais e não funcionais, as visões do projeto, que serão apresentadas a seguir, assim como o módulo de apresentação. Também estão presentes nesta tela as tecnologias utilizadas seguido da sua justificativa, as referências do documento e os estilos e abordagens de arquitetura escolhidos seguido da sua justificativa.
 
@@ -23,7 +23,7 @@ Nesta tela é apresentado a criação do documento de Modelo de Arquitetura, con
 
 
 
-3.**Tela 3**
+>**Tela 3**
 
 Como descrito na tela anterior. Nesta tela será incrementada a visão comportamental do documento. Estando presente as descrições do comportamento de domínio, um diagrama dessa visão como um aquivo de imagem, a visão atual desta visão e a apresentação Behavioral que será abordada mais adiante, assim como os stakeholders, que será uma descrição das partes interessadas e as suas preocupações de que esta visão se destina a abordar, descrevendo também o nível de detalhe que essa visão irá utilizar, a fim de satisfazer cada um stakeholders específico.
 
@@ -31,7 +31,7 @@ Como descrito na tela anterior. Nesta tela será incrementada a visão comportam
 
 
 
-4.**Tela 4**
+>**Tela 4**
 
 Esta tela adiciona a visão comportamental do projeto, que basicamente descrição do comportamento do domínio, usando diagramas para representar a iteração entre classes de domínio e  suas variáveis. Para tal elemento é preciso descrever a visão atual do projeto, logo depois  descrever também os tipos de elementos presentes em tal visão,  e as relações entre estes. Outros pontos que serão descrito são a propriedades destes elementos, que os fazem importantes para determinada visão do projeto e suas possíveis restrições. 
 
@@ -39,7 +39,7 @@ Esta tela adiciona a visão comportamental do projeto, que basicamente descriç�
 
 
 
-5.**Tela 5** 
+>**Tela 5** 
 
 Seguindo a Tela 3, será descrito nesta tela apresentação Behavioral que foi citada. Nela estarão presentes informações como o diagrama de sequência em formato de imagem, uma breve descrição desta apresentação e logo adiante uma seção que tem o objetivo identificar as mensagens do diagrama de sequência relacionando-o com o recurso que a move. Finalizando assim a visão comportamental do documento.
 
@@ -47,7 +47,7 @@ Seguindo a Tela 3, será descrito nesta tela apresentação Behavioral que foi c
 
 
 
-6.**Tela 6** 
+>**Tela 6** 
 
 Continuando o documento de Modelo de Arquitetura, conforme apresentado na Tela 2. Nesta tela será descrito a visão de implementação que irá conter uma descrição da visão atual da implementação, seguido da apresentação de implementação que será implementada da mesma maneira que a tela 5, além disso, nesta visão também é apresentado uma descrição das partes interessadas, os stakeholders já citados. Encerrando assim a visão de Implementação.
 
@@ -57,7 +57,7 @@ Seguindo as visões do documento de Modelo de Arquitetura a última visão, por�
 
 
 
-7.**Tela 7** 
+>**Tela 7** 
 
 Após a visão atual do documento de Modelo de Arquitetura, o próximo campo  é o Modulo Catalog. Nesta Tela irá conter o nome do modulo, um diagrama de módulo através do arquivo de imagem, uma descrição para cada módulo previamente elaborado, uma apresentação do modulo que será descrito logo a seguir e uma sub-seção para descrever os componentes, apresentado o diagrama de componentes, uma descrição, as funcionalidades relacionadas  e uma diretriz.
 
@@ -65,7 +65,7 @@ Após a visão atual do documento de Modelo de Arquitetura, o próximo campo  é
 
 
 
-8.**Tela 8** 
+>**Tela 8** 
 
 Como citado na tela anterior, nesta tela será descrito a apresentação dos módulos, onde será informado uma descrição do relacionamento dos módulos e uma seção para descrever quais os módulos que estarão sendo relacionados, como o seu nome, o diagrama do modulo e uma descrição de cada módulo.
 
@@ -73,7 +73,7 @@ Como citado na tela anterior, nesta tela será descrito a apresentação dos mó
 
 
 
-9.**Tela 9** 
+>**Tela 9** 
 
 Ao concluir o modulo catalog do documento de Modelo de Arquitetura, a próxima tela é a diretriz, onde vai ser informado o nome da diretriz e os elementos que estão presentes nela, como os atributos de qualidade que serão afetados, os estímulos, as respostas e as estratégias relacionadas a diretriz. Desta fórmula concluindo a primeira etapa da criação do documento
 
@@ -81,7 +81,7 @@ Ao concluir o modulo catalog do documento de Modelo de Arquitetura, a próxima t
 
 
 
-10.**Tela 10** 
+>**Tela 10** 
 
 Ao ser selecionado a segunda opção demonstrada na Tela 1, é apresentada a tela do documento de relatório de arquitetura e avaliação, onde será descrito algumas informações como, a qual documento de modelo de arquitetura que ele está vinculado, uma descrição da qualidade, dos riscos  e não riscos encontrados durante a avaliação, um diagrama da arquitetura, uma breve descrição e as principais abordagens da arquitetura, a descrição dos pontos de sensibilidade encontrados durante a avaliação, a descrição das restrições vulnerabilidade ou diretrizes encontradas durante a avaliação e a  descrição dos pontos de trade-off encontrados durante a avaliação.
 
