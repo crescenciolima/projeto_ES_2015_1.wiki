@@ -10,19 +10,31 @@ Crescencio Lima (_**product owner**_) @cretchas
 ## **EQUIPES:**
 
 ### Equipe Siliqua:
-Breno Lessa @brenolessa
-Dhiego Morais @dhiegomorais
-Hugo Brito @hugobrito
-Maiane Salomão @maisalomao
-Matheus Sampaio @matheussampaio
-Moara Brito @moarabritto
+Breno Lessa _@brenolessa_
+
+Dhiego Morais _@dhiegomorais_
+
+Hugo Brito _@hugobrito_
+
+Maiane Salomão _@maisalomao_
+
+Matheus Sampai _@matheussampaio_
+
+Moara Brito _@moarabritto_
 
 
 ### Equipe Siliqua:
-Abner Carvalho @abnerscarvalho
-Cleiton Amorim @amorimcltn
-Filipe Freitas @filipefs
-Kauanna Vieira @kauannavs
-Saionara Araújo @saionaraaraujo
-Sócrates Soares @socratessoares
-Talita Mercês @talitamerces
+
+Abner Carvalho _@abnerscarvalho_
+
+Cleiton Amorim _@amorimcltn_
+
+Filipe Freitas _@filipefs_
+
+Kauanna Vieira _@kauannavs_
+
+Saionara Araújo _@saionaraaraujo_
+
+Sócrates Soares _@socratessoares_
+
+Talita Mercês _@talitamerces_
