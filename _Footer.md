@@ -1,5 +1,3 @@
-### Equipe Siliqua
-
 ##### Projeto desenvolvido para disciplina de Engenharia de Software 2015.1 do curso de Sistemas de Informação do Instituto Federal de Educação, Ciência e Tecnologia da Bahia (IFBA), campus Vitória da Conquista.
 
 Sobre o projeto:
@@ -7,7 +5,9 @@ Desenvolvido em python (v. 1.5), usando o framework Django (v. 2.7). Pacotes "Pi
 
 
 
-Crescencio Lima (product owner) @cretchas 
+Crescencio Lima (_**product owner**_) @cretchas 
+
+## **EQUIPES:**
 
 ### Equipe Siliqua:
 Breno Lessa @brenolessa
@@ -18,3 +18,11 @@ Matheus Sampaio @matheussampaio
 Moara Brito @moarabritto
 
 
+### Equipe Siliqua:
+Abner Carvalho @abnerscarvalho
+Cleiton Amorim @amorimcltn
+Filipe Freitas @filipefs
+Kauanna Vieira @kauannavs
+Saionara Araújo @saionaraaraujo
+Sócrates Soares @socratessoares
+Talita Mercês @talitamerces
