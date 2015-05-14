@@ -31,6 +31,19 @@
 * 22/04/2015
 
 ***
+***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 0701
+
+### Data do Teste
+* 05/05/2015
 
 ***
 
@@ -62,7 +75,18 @@
 
 ### Data do Teste
 * 22/04/2015
+***
+### Resultado do Teste
+* Passed
 
+### Nome do Testador
+* Siliqua
+
+### SPRINT/RELEASE
+* 0701
+
+### Data do Teste
+* 04/05/2015
 ***
 
 ***
@@ -95,6 +119,20 @@
 
 ### Data do Teste
 * 22/04/2015
+
+***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 0701
+
+### Data do Teste
+* 04/05/2015
 
 ***
 
@@ -131,6 +169,19 @@
 * 22/04/2015
 
 ***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 0701
+
+### Data do Teste
+* 04/05/2015
+***
 
 ***
 
@@ -163,6 +214,20 @@
 
 ### Data do Teste
 * 22/04/2015
+
+***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 0701
+
+### Data do Teste
+* 04/05/2015
 
 ***
 
@@ -199,6 +264,20 @@
 * 22/04/2015
 
 ***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 0701
+
+### Data do Teste
+* 04/05/2015
+
+***
 
 ***
 
@@ -231,6 +310,20 @@
 
 ### Data do Teste
 * 22/04/2015
+
+***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 0701
+
+### Data do Teste
+* 04/05/2015
 
 ***
 
@@ -355,6 +448,20 @@
 * 22/04/2015
 
 ***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 0701
+
+### Data do Teste
+* 04/05/2015
+
+***
 
 ***
 
@@ -387,6 +494,20 @@ campos. / **RESULTADO ESPERADO:** É retornada uma resposta com o código de sta
 
 ### Data do Teste
 * 22/04/2015
+
+***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 0701
+
+### Data do Teste
+* 04/05/2015
 
 ***
 
@@ -422,6 +543,19 @@ campos. / **RESULTADO ESPERADO:** É retornada uma resposta com o código de sta
 * 22/04/2015
 
 ***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 0701
+
+### Data do Teste
+* 04/05/2015
+***
 
 ***
 
@@ -453,6 +587,20 @@ campos. / **RESULTADO ESPERADO:** É retornada uma resposta com o código de sta
 
 ### Data do Teste
 * 22/04/2015
+
+***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 0701
+
+### Data do Teste
+* 04/05/2015
 
 ***
 
@@ -489,6 +637,20 @@ campos. / **RESULTADO ESPERADO:** É retornada uma resposta com o código de sta
 * 22/04/2015
 
 ***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 0701
+
+### Data do Teste
+* 04/05/2015
+
+***
 
 ***
 
@@ -522,6 +684,20 @@ campos. / **RESULTADO ESPERADO:** É retornada uma resposta com o código de sta
 * 22/04/2015
 
 ***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 0701
+
+### Data do Teste
+* 04/05/2015
+
+***
 
 ***
 
@@ -553,3 +729,17 @@ campos. / **RESULTADO ESPERADO:** É retornada uma resposta com o código de sta
 
 ### Data do Teste
 * 22/04/2015
+
+***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 0701
+
+### Data do Teste
+* 04/05/2015
