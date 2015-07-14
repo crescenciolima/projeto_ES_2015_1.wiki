@@ -8,19 +8,19 @@ Projeto desenvolvido utilizando a metodologia ágil Scrum. Os alunos foram organ
 
 Crescencio Lima (_**product owner**_) @cretchas 
 
-## **EQUIPES:**
+**EQUIPES:**
 
-### Equipe Canary:
-Allexandres Sampaio [@allexandresampaio](https://github.com/allexandresampaio)
-Danilo Lopes [@loppesdan](https://github.com/loppesdan)
-Diana Crys [@dianacrys](https://github.com/dianacrys)
-Igo Romero [@igoromero](https://github.com/igoromero)
-Manuela Amaral [@manuela1111](https://github.com/manuela1111)
+**Equipe Canary:**  
+Allexandres Sampaio [@allexandresampaio](https://github.com/allexandresampaio)  
+Danilo Lopes [@loppesdan](https://github.com/loppesdan)  
+Diana Crys [@dianacrys](https://github.com/dianacrys)  
+Igo Romero [@igoromero](https://github.com/igoromero)  
+Manuela Amaral [@manuela1111](https://github.com/manuela1111)  
 
-### Equipe Siliqua:
+**Equipe Siliqua:**
 Breno Lessa _@brenolessa_ | Dhiego Morais _@dhiegomorais_ | Hugo Brito _@hugobrito_ | Maiane Salomão _@maisalomao_ | Matheus Sampai _@matheussampaio_ | Moara Brito _@moarabritto_
 
-### Equipe Sirius:
+**Equipe Sirius:**
 Abner Carvalho _@abnerscarvalho_ | Cleiton Amorim _@amorimcltn_ | Filipe Freitas _@filipefs_ | Kauanna Vieira _@kauannavs_ | Saionara Araújo _@saionaraaraujo_ | Sócrates Soares _@socratessoares_ | Talita Mercês _@talitamerces_
 
 
@@ -36,15 +36,17 @@ Project developed using Scrum agile methodology. The students were organized in 
 
 Crescencio Lima (_**product owner**_) @cretchas 
 
-Team Canary:
-Allexandres Sampaio [@allexandresampaio](github.com/@allexandresampaio)
-Danilo Lopes [@loppesdan](github.com/@loppesdan)
-Diana Crys [@dianacrys](github.com/@dianacrys)
-Igo Romero [@igoromero](github.com/@igoromero)
-Manuela Amaral [@manuela1111](github.com/@manuela1111)
+**TEAMS:**
 
-Team Siliqua:
+**Team Canary:**  
+Allexandres Sampaio [@allexandresampaio](github.com/@allexandresampaio)  
+Danilo Lopes [@loppesdan](github.com/@loppesdan)  
+Diana Crys [@dianacrys](github.com/@dianacrys)  
+Igo Romero [@igoromero](github.com/@igoromero)  
+Manuela Amaral [@manuela1111](github.com/@manuela1111)  
+
+**Team Siliqua:**
 Breno Lessa _@brenolessa_ | Dhiego Morais _@dhiegomorais_ | Hugo Brito _@hugobrito_ | Maiane Salomão _@maisalomao_ | Matheus Sampai _@matheussampaio_ | Moara Brito _@moarabritto_
 
-Team Sirius:
+**Team Sirius:**
 Abner Carvalho _@abnerscarvalho_ | Cleiton Amorim _@amorimcltn_ | Filipe Freitas _@filipefs_ | Kauanna Vieira _@kauannavs_ | Saionara Araújo _@saionaraaraujo_ | Sócrates Soares _@socratessoares_ | Talita Mercês _@talitamerces_
