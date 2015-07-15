@@ -39,11 +39,11 @@ Crescencio Lima (_**product owner**_) @cretchas
 **TEAMS:**
 
 **Team Canary:**  
-Allexandres Sampaio [@allexandresampaio](github.com/@allexandresampaio)  
-Danilo Lopes [@loppesdan](github.com/@loppesdan)  
-Diana Crys [@dianacrys](github.com/@dianacrys)  
-Igo Romero [@igoromero](github.com/@igoromero)  
-Manuela Amaral [@manuela1111](github.com/@manuela1111)  
+Allexandres Sampaio [@allexandresampaio](https://github.com/allexandresampaio)  
+Danilo Lopes [@loppesdan](https://github.com/loppesdan)  
+Diana Crys [@dianacrys](https://github.com/dianacrys)  
+Igo Romero [@igoromero](https://github.com/igoromero)  
+Manuela Amaral [@manuela1111](https://github.com/manuela1111)  
 
 **Team Siliqua:**
 Breno Lessa _@brenolessa_ | Dhiego Morais _@dhiegomorais_ | Hugo Brito _@hugobrito_ | Maiane Salomão _@maisalomao_ | Matheus Sampai _@matheussampaio_ | Moara Brito _@moarabritto_
