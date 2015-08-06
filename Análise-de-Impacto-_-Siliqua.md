@@ -5,7 +5,7 @@ Sabe-se que os sistemas de software estão sujeitos a mudanças contínuas, e ta
 A análise feita pela Equipe Siliqua é estática e baseou-se na técnica de fechamento transitivo. Esta por sua vez, captura a noção intuitiva de relações diretas e indiretas, além de considerar todas as possibilidades de execução do sistema.<br/>
 A Figura 1 apresenta uma tabela, onde é possível identificar como se deu tais impactos com a evolução do software.<br/>
 
-<img src="http://s29.postimg.org/hjdbhsszr/An_lise.png" width="950" height="400">
+<img src="http://s7.postimg.org/ifrhn7tsb/Analise2_0.png" width="950" height="400">
 
 ### Bibliografica
 Hattori, L., P., **Análise Probabilística de Impacto de Mudanças Baseada em Históricos de Mudanças do Software.** Tese de Mestrado, Universidade Federal de Campina Grande - UFCG. Disponível em: <http://docs.computacao.ufcg.edu.br/posgraduacao/dissertacoes/2008/Dissertacao_LilePalmaHattori.pdf> 2008.<br/>
