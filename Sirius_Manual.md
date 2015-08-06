@@ -121,6 +121,16 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 
 
 ***
+# > Classificações das Métricas de Avaliação
+
+### Adicionar Classificação
+
+1.Para adicionar Diretrizes, clique no botão “**Adicionar**” (selecionado de vermelho), como na Figura 12.<img src="https://scontent-gru1-1.xx.fbcdn.net/hphotos-xtf1/t31.0-8/11838558_866948300050610_3736316684926834488_o.jpg" width="763" height="327"> 
+>**Figura 12**
+
+
+
+***
 # > Diretrizes
 
 ### Adicionar Diretrizes
