@@ -16,7 +16,7 @@ Esse manual fornecerá informações necessárias para realizar com sucesso a ut
 Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**. Após isso, clique no botão **Acessar**.
 
 
-<img src="https://fbcdn-sphotos-g-a.akamaihd.net/hphotos-ak-xpa1/v/t1.0-9/11205002_821008237977950_5940417721189636947_n.jpg?oh=2a980a7fcfc786d08701d21cd1bf0976&oe=55C6FDB5&__gda__=1438693645_c62e6da34dd4d439edb9a12693ba1237" width="770" height="353">
+<img src="https://fbcdn-sphotos-g-a.akamaihd.net/hphotos-ak-xfa1/v/t1.0-9/11205002_821008237977950_5940417721189636947_n.jpg?oh=58da877bd7c1d44b7f786d9348d029a7&oe=563DA4B5&__gda__=1447694467_a23b922c691accaa13e8caa00488e482" width="770" height="353">
 > **Figura 1**
 
 
