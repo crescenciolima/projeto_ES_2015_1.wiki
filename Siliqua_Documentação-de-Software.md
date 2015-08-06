@@ -195,7 +195,7 @@ Nas Figuras 11 e 12 são apresentados os campos para adicionar um novo Padrão.
 
 <img src="http://s14.postimg.org/tdfd0sen5/image.png" width="450" height="400">
 
-<img src="http://s11.postimg.org/a5lvq9yg3/image.png" width="450" height="400">
+<img src="http://s13.postimg.org/5mtzxpr3b/01_mod.jpg" width="450" height="400">
 
 **Nome:** Nesse campo, deve-se digitar o nome do padrão.<br/>
 **Aliase:** Nesse campo, deve-se adicionar um endereço de e-mail.<br/>
