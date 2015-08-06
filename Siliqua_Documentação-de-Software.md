@@ -78,7 +78,7 @@ Sistema deve permitir a inclusão de imagem ao padrão: Seja possível incluir d
 
 A Figura 1 mostra a tela inicial do sistema. Para ter acesso ao mesmo é necessário informar o login e senha correspondente. O login pode ser de usuário comum ou de administrador.
 
-<img src="http://s13.postimg.org/9qomnpkuv/image.png" width="450" height="380">
+<img src="http://s13.postimg.org/9qomnpkuv/image.png" width="450" height="400">
 
 **Username:** Nesse campo você deve informar o seu login.<br/>
 **Senha:** Nesse campo deve ser informado a senha.
