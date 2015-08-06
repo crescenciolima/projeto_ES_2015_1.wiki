@@ -392,7 +392,7 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 
 1.Para modificar Visões Atuais Comportamentais, clique no botão “**Modificar**” (selecionado de vermelho), como visto na Figura 42.
 
-<img src="https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xpf1/v/t1.0-9/603735_821284467950327_7847089847224740088_n.jpg?oh=9b9eb31e8a342653c53746bca1837b76&oe=55DC7831&__gda__=1438860509_e593a52df05509af64f04cb84fcbc992" width="763" height="327"> 
+<img src="https://scontent-gru1-1.xx.fbcdn.net/hphotos-xfp1/v/t1.0-9/603735_821284467950327_7847089847224740088_n.jpg?oh=2b6ae3a56fe88b4fd2b2c0bee6b7b8c9&oe=56531F31" width="763" height="327"> 
 >**Figura 42**
 
 2.A seguinte tela aparecerá(Figura 43), selecione o arquivo desejado.
