@@ -156,7 +156,7 @@ As Figura 8 e 9 representam as telas com os campos para adicionar uma nova Decis
 
 <img src="http://s14.postimg.org/hq8a2y8f5/image.png" width="450" height="400">
 
-<img src="http://s7.postimg.org/8cl9wimgr/image.png" width="450" height="400">
+<img src="http://s30.postimg.org/oe46wcn69/02_mod.jpg" width="450" height="400">
 
 **Nome:** Nesse campo, deve-se digitar o nome da decisão.<br/>
 **Descrição:** Nesse campo, deve-se adicionar uma descrição à decisão.<br/>
@@ -195,7 +195,7 @@ Nas Figuras 11 e 12 são apresentados os campos para adicionar um novo Padrão.
 
 <img src="http://s14.postimg.org/tdfd0sen5/image.png" width="450" height="400">
 
-<img src="http://s29.postimg.org/qst2z46jb/image.png" width="450" height="400">
+<img src="http://s11.postimg.org/a5lvq9yg3/image.png" width="450" height="400">
 
 **Nome:** Nesse campo, deve-se digitar o nome do padrão.<br/>
 **Aliase:** Nesse campo, deve-se adicionar um endereço de e-mail.<br/>
