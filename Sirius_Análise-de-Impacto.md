@@ -1,7 +1,12 @@
-## Introdução
+### Introdução
 
-Segundo um estudo de A análise de impacto de mudanças é o processo que permite engenheiros de software identificar as consequências da alteração no programa representa um processo típico de análise de impacto em uma fábrica de software, por exemplo. Nesse processo, as propostas de mudanças são passadas para o analista que é responsável por identificar o impacto porque conhece a arquitetura do sistema e pode identificar as alterações necessárias para realizar a mudança proposta. Após a identificação do impacto, ocorre a estimativa de esforço e a realização da mudança. Durante a implementação das mudanças, é possível que novos impactos sejam encontrados, representando que a estimativa não estava de acordo com a realidade. Para revalidar o software após a mudança, realiza-se testes de regressão para certificar que o comportamento do sistema não foi afetada.
+Segundo MAIA A análise de impacto de mudanças é o processo que permite identificar as consequências da alteração no programa. A partir disso, as propostas de alterações são enviadas ao analista, responsável por identificar o impacto porque conhece a arquitetura do sistema e pode identificar as alterações necessárias para realizar a mudança proposta. Após o levantamento dos impactos, é aferido o possível esforço para o alcanço dos objetivos. Posteriormente é possível que novos impactos sejam encontrados, representando que a estimativa não estava de acordo com a realidade. (MAIA,2009)
 
+Dessa forma, foi avaliado o que as novas recomendações para o projeto implicariam e o seu grau de dificuldade.
+
+
+
+### Análise de impacto
 
 <img src="https://scontent-gru1-1.xx.fbcdn.net/hphotos-xtp1/v/t1.0-9/11846651_866984426713664_2257912235675418831_n.jpg?oh=063c9455c7ce90008bb30a2a4f18395f&oe=5655AAEF" width="750">
 
