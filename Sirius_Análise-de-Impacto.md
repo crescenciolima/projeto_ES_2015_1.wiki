@@ -3,10 +3,21 @@
 Segundo MAIA A análise de impacto de mudanças é o processo que permite identificar as consequências da alteração no programa. A partir disso, as propostas de alterações são enviadas ao analista, responsável por identificar o impacto porque conhece a arquitetura do sistema e pode identificar as alterações necessárias para realizar a mudança proposta. Após o levantamento dos impactos, é aferido o possível esforço para o alcanço dos objetivos. Posteriormente é possível que novos impactos sejam encontrados, representando que a estimativa não estava de acordo com a realidade. (MAIA,2009)
 
 Dessa forma, foi avaliado o que as novas recomendações para o projeto implicariam e o seu grau de dificuldade.
-<br/>
-
+<br/><br/><br/>
 
 ### Análise de impacto
+A equipe Sirius ao avaliar os impactos no projeto chegou aos seguintes resultados:
+<br/>
+<br/><br/>
+* **FAZER A INTEGRAÇÃO DO APÊNDICE A (PROJETO - CANARY =  ModeloArquitetura - SRUS)**
+Com base na existência da funcionalidade referente ao apêndice A em comum entre a equipe SIRIUS e CANARY, se faz necessária à escolha de um que se enquadre aos requisitos do projeto. Essa alteração é considerada como um alto impacto para as classes alteradas. O custo de impacto está na adequação das funcionalidades do Apêndice A da CANARY no módulo SIRIUS nas entidades afetadas. <br/>
+* **SUBSTITURIR OS CAMPOS DE DESCRIÇÃO (TABELA InformacaoArquitetural)**
+A descrição, segundo as informações do material de apoio, é apenas informar o cenário ou determinada fase em que essas informações coletadas. Proporcionando assim um baixo impacto para as classes que serão modificadas. O custo do impacto fica sendo a alteração do campo de descrição para que possa lidar com dados específicos para a descrição. <br/>
+
+Obs.: Para todas essas alterações é necessário uma nova bateria de testes.
+
+
+
 
 <img src="https://scontent-gru1-1.xx.fbcdn.net/hphotos-xtp1/v/t1.0-9/11846651_866984426713664_2257912235675418831_n.jpg?oh=063c9455c7ce90008bb30a2a4f18395f&oe=5655AAEF" width="750">
 
