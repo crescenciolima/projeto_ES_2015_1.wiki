@@ -151,15 +151,15 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 
 1.Para apagar uma Classificações das Métricas de Avaliação, clique no botão “**Modificar**” (selecionado de vermelho), como na Figura 14.
 
-2.A seguinte tela de listagens de classificaçoes aparecerá. 
+2.A seguinte tela de listagens de classificações surgirá. 
 <img src="https://scontent-gru1-1.xx.fbcdn.net/hphotos-xtf1/t31.0-8/11802714_866948340050606_7950720907952416927_o.jpg" width="763" > 
 >**Figura 15**
 
-2.Selecione o arquivo desejado.
+3.Selecione o arquivo desejado.
 <img src="https://scontent-gru1-1.xx.fbcdn.net/hphotos-xta1/t31.0-8/11792005_866948373383936_7542444262161619437_o.jpg" width="763" > 
 >**Figura 16**
 
-3.Selecione o arquivo desejado, na aba “**Ação**” clique em “**Remover Classificações das Métricas de Avaliação selecionados**”, em seguida no botão “**Ir**”. Então confirme a exclusão.
+3.Selecione o arquivo desejado, na aba “**Ação**” clique em “**Remover Classificações das Métricas de Avaliação selecionados**”, em seguida no botão “**Salvar**”. Então confirme a exclusão.
 
 
 ***
@@ -167,13 +167,13 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 
 ### Adicionar Diretrizes
 
-1.Para adicionar Diretrizes, clique no botão “**Adicionar**” (selecionado de vermelho), como na Figura 12.
+1.Para adicionar Diretrizes, clique no botão “**Adicionar**” (selecionado de vermelho), como na Figura 17.
 <img src="https://scontent-gru.xx.fbcdn.net/hphotos-xpa1/v/t1.0-9/10354166_821069854638455_4044948425187648403_n.jpg?oh=cc74f1e73f4feea6f06c51ecc69dfc65&oe=55C5AFF5" width="763" height="327"> 
->**Figura 12**
+>**Figura 17**
 
-2.A seguinte tela aparecerá(Figura 13).
+2.A seguinte tela aparecerá(Figura 18).
 <img src="https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xfp1/v/t1.0-9/11203255_821070501305057_5779085052151263648_n.jpg?oh=caf95ba1c27724a60932f40af9fb7bdf&oe=55D41C56&__gda__=1438681311_769db0046d5eeec8cccb05f21fd46fdd" width="763" height="279"> 
->**Figura 13**
+>**Figura 18**
 
 3.Preencha os campos solicitados, evitando deixar algum em branco e clique no botão azul “**Salvar**” na parte inferior direita da aplicação.
 
@@ -181,13 +181,14 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 
 ### Modificar Diretrizes
 
-1.Para modificar Diretrizes, clique no botão “**Modificar**” (selecionado de vermelho), como na Figura 14.
+1.Para modificar Diretrizes, clique no botão “**Modificar**” (selecionado de vermelho), como na Figura 19.
+
 <img src="https://fbcdn-sphotos-g-a.akamaihd.net/hphotos-ak-xpt1/v/t1.0-9/11167793_821071234638317_8588552987378333008_n.jpg?oh=9eadd8281eacfbfdb0395a14a9c630ac&oe=55D26032&__gda__=1439519286_9031ad8533a77b20a1b406f70f47787e" width="763" height="327"> 
->**Figura 14**
+>**Figura 19**
 
 2.A seguinte tela aparecerá, selecione o arquivo desejado.
 <img src="https://fbcdn-sphotos-a-a.akamaihd.net/hphotos-ak-xpa1/v/t1.0-9/11188279_821071737971600_602610707940391644_n.jpg?oh=ec90d3aeb4da329684b78eaeb0b26e83&oe=55CA2EFB&__gda__=1439951558_d5a0ccb409e791268092cc00da4db13f" width="763" height="167"> 
->**Figura 15**
+>**Figura 20**
 
 3.Uma tela semelhante ao adicionar Diretrizes aparecerá. Basta modificar os campos solicitados, evitando deixar algum em branco, em seguida clique no botão azul “**Salvar**” na parte inferior direita da aplicação.
 
@@ -195,13 +196,52 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 
 ### Apagar Diretrizes
 
-1.Para apagar uma Diretriz, clique no botão “**Modificar**” (selecionado de vermelho), como na Figura 14.
+1.Para apagar uma Diretriz, clique no botão “**Modificar**” (selecionado de vermelho), como na Figura 19.
 
 2.Selecione o arquivo desejado.
 <img src="https://scontent-gru.xx.fbcdn.net/hphotos-xap1/v/t1.0-9/10357812_821074427971331_4085039754657154190_n.jpg?oh=b1914767bbfd286e1d98408bbd7c6130&oe=55C44286" width="763" height="232"> 
->**Figura 16**
+>**Figura 20**
 
-3.Selecione o arquivo desejado, na aba “**Ação**” clique em “**Remover Diretrizes selecionados**”, em seguida no botão “**Ir**”. Então confirme a exclusão.
+3.Selecione o arquivo desejado, na aba “**Ação**” clique em “**Remover Diretrizes selecionados**”, em seguida no botão “**Salvar**”. Então confirme a exclusão.
+
+
+***
+# > Informações Arquiteturais
+
+### Adicionar Informações Arquiteturais
+
+1.Para adicionar Informações Arquiteturais, clique no botão “**Adicionar**” (selecionado de vermelho), como na Figura 21.
+<img src="https://scontent-gru1-1.xx.fbcdn.net/hphotos-xft1/t31.0-8/11802704_866948396717267_8934581300023664718_o.jpg" width="763"> 
+>**Figura 21**
+
+2.A seguinte tela aparecerá(Figura 22).
+<img src="https://fbcdn-sphotos-b-a.akamaihd.net/hphotos-ak-xfp1/v/t1.0-9/11041658_866948393383934_7089590068256427648_n.jpg?oh=a562f93d7d0350aea0a53f685ebb9369&oe=5637EA53&__gda__=1448415450_4d5c1749e89882c9830aa98f57866790" width="763"> 
+>**Figura 22**
+
+3.Preencha os campos solicitados, evitando deixar algum em branco e clique no botão azul “**Salvar**” na parte inferior direita da aplicação.
+
+
+
+### Modificar Informações Arquiteturais
+
+1.Para modificar Informações Arquiteturais, clique no botão “**Modificar**” (selecionado de vermelho), como na Figura 23.
+
+<img src="https://fbcdn-sphotos-d-a.akamaihd.net/hphotos-ak-xap1/v/t1.0-9/11828742_866948470050593_4200443244081355413_n.jpg?oh=be92f573270f0b5ca26649950a5d102e&oe=56519DC6&__gda__=1448411930_4e7d9305bcc73905486c44cf2fb0e7ee" width="763"> 
+>**Figura 23**
+
+2.Uma tela semelhante ao adicionar Informações Arquiteturais aparecerá. Basta modificar os campos solicitados, evitando deixar algum em branco, em seguida clique no botão azul “**Salvar**” na parte inferior direita da aplicação.
+
+
+
+### Apagar Informações Arquiteturais
+
+1.Para apagar uma Informações Arquiteturais, clique no botão “**Modificar**” (selecionado de vermelho), como na Figura 23.
+
+2.Selecione o arquivo desejado.
+<img src="https://fbcdn-sphotos-d-a.akamaihd.net/hphotos-ak-xap1/v/t1.0-9/11828687_866948500050590_2714442057208427978_n.jpg?oh=0fc7fb0cb64bd33cee0c86072a8c21f4&oe=563952B8&__gda__=1448260708_afe7782fd3865dec124e99e9a4eb1fe5" width="763"> 
+>**Figura 24**
+
+3.Selecione o arquivo desejado, na aba “**Ação**” clique em “**Remover Informações Arquiteturais selecionados**”, em seguida no botão “**Salvar**”. Então confirme a exclusão.
 
 
 ***
