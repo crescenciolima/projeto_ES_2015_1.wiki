@@ -128,6 +128,38 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 1.Para adicionar Diretrizes, clique no botão “**Adicionar**” (selecionado de vermelho), como na Figura 12.<img src="https://scontent-gru1-1.xx.fbcdn.net/hphotos-xtf1/t31.0-8/11838558_866948300050610_3736316684926834488_o.jpg" width="763" height="327"> 
 >**Figura 12**
 
+2.A seguinte tela aparecerá(Figura 13).
+<img src="https://scontent-gru1-1.xx.fbcdn.net/hphotos-xap1/v/t1.0-9/11796350_866948290050611_7708318050038561709_n.jpg?oh=06e091c70f6d9a61ca46dfe025cb34bd&oe=5657129C" width="763"> 
+>**Figura 13**
+
+3.Preencha os campos solicitados, evitando deixar algum em branco e clique no botão azul “**Salvar**” na parte inferior direita da aplicação.
+
+
+
+
+### Modificar Classificações das Métricas de Avaliação
+
+1.Para modificar Classificações das Métricas de Avaliação, clique no botão “**Modificar**” (selecionado de vermelho), como na Figura 14.
+<img src="https://fbcdn-sphotos-f-a.akamaihd.net/hphotos-ak-xpt1/t31.0-8/11709985_866948353383938_2891734467837392446_o.jpg" width="763"> 
+>**Figura 14**
+
+2.Uma tela semelhante ao adicionar Classificações das Métricas de Avaliação aparecerá. Basta modificar os campos solicitados, evitando deixar algum em branco, em seguida clique no botão azul “**Salvar**” na parte inferior direita da aplicação.
+
+
+
+### Apagar Classificações das Métricas de Avaliação
+
+1.Para apagar uma Classificações das Métricas de Avaliação, clique no botão “**Modificar**” (selecionado de vermelho), como na Figura 14.
+
+2.A seguinte tela de listagens de classificaçoes aparecerá. 
+<img src="https://scontent-gru1-1.xx.fbcdn.net/hphotos-xtf1/t31.0-8/11802714_866948340050606_7950720907952416927_o.jpg" width="763" > 
+>**Figura 15**
+
+2.Selecione o arquivo desejado.
+<img src="https://scontent-gru1-1.xx.fbcdn.net/hphotos-xta1/t31.0-8/11792005_866948373383936_7542444262161619437_o.jpg" width="763" > 
+>**Figura 16**
+
+3.Selecione o arquivo desejado, na aba “**Ação**” clique em “**Remover Classificações das Métricas de Avaliação selecionados**”, em seguida no botão “**Ir**”. Então confirme a exclusão.
 
 
 ***
