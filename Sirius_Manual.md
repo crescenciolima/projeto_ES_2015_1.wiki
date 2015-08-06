@@ -28,13 +28,13 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 
 1.Para adicionar **Apresentação dos Módulos**, clique no botão “**Adicionar**” (selecionado de vermelho), conforme a Figura 2.
 
-<img src="https://fbcdn-sphotos-c-a.akamaihd.net/hphotos-ak-xaf1/v/t1.0-9/11159493_821043591307748_4669701009084150414_n.jpg?oh=1414ccf8410e74d8753883149d25ebcc&oe=55DEBDF3&__gda__=1440343362_63e2d924a7c53a5dbe56ec3b9bba8c84" width="770" height="353"> 
+<img src="https://scontent-gru1-1.xx.fbcdn.net/hphotos-xap1/v/t1.0-9/11159493_821043591307748_4669701009084150414_n.jpg?oh=c8c362948069e0438c79cd2722bba180&oe=565564F3" width="770"> 
 >**Figura 2**
 
 
 2.A seguinte tela aparecerá, na Figura 3.
 
-<img src="https://scontent-gru.xx.fbcdn.net/hphotos-xta1/v/l/t1.0-9/11165201_821044754640965_5838640243724812305_n.jpg?oh=9e743f6941c20f934637dc8c38b1bd98&oe=55C254ED" width="770" height="353"> 
+<img src="https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xtp1/v/t1.0-9/11165201_821044754640965_5838640243724812305_n.jpg?oh=b4f870ad3c6f5d47c0009b6f8d0c583a&oe=5643C7AD&__gda__=1451455387_203d932306cd73a8130fa5843a61afc9" width="770"> 
 >**Figura 3**
 
 
@@ -46,17 +46,11 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 
 1.Para modificar **Apresentação dos módulos**, clique no botão “**Modificar**” (selecionado de vermelho), como na Figura 4.
 
-<img src="https://fbcdn-sphotos-f-a.akamaihd.net/hphotos-ak-xpa1/v/t1.0-9/11201629_821054047973369_7744936971251158023_n.jpg?oh=89a3da35cd130031390581d7f4ad8674&oe=55DA70E2&__gda__=1439210842_1783d246dd6615b25e0a655f14a3e8ec" width="770" height="353"> 
+<img src="https://fbcdn-sphotos-d-a.akamaihd.net/hphotos-ak-xtp1/v/t1.0-9/11201629_821054047973369_7744936971251158023_n.jpg?oh=4cf1c673f768db95dc86039c9e07a69b&oe=565117E2&__gda__=1447357396_e5bb0e4c4b35b37f2d8bec11f461351c" width="770"> 
 >**Figura 4**
 
 
-2.A seguinte tela aparecerá(Figura 5), selecione o arquivo desejado.
-
-<img src="https://scontent-gru.xx.fbcdn.net/hphotos-xfp1/v/t1.0-9/11165261_821057311306376_5575325587117947385_n.jpg?oh=c3d04c9ba4ab90fe0ab85d8eff6f7248&oe=55D5AAD3" width="763" height="168"> 
->**Figura 5**
-
-
-3.Uma tela semelhante ao adicionar “**Apresentação dos Módulos**” aparecerá. Basta modificar os campos solicitados, evitando deixar algum em branco, em seguida clique no botão azul “**Salvar**” na parte inferior direita da aplicação.
+2.Uma tela semelhante ao adicionar “**Apresentação dos Módulos**” aparecerá. Basta modificar os campos solicitados, evitando deixar algum em branco, em seguida clique no botão azul “**Salvar**” na parte inferior direita da aplicação.
 
 
 
@@ -64,28 +58,30 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 
 1.Para apagar uma Apresentação dos módulos, clique no botão “**Modificar**” (selecionado de vermelho), como na Figura 4.
 
-2.Selecione o arquivo desejado(Figura 6).
+2.Selecione o arquivo desejado(Figura 5).
 
-<img src="https://fbcdn-sphotos-e-a.akamaihd.net/hphotos-ak-xta1/v/t1.0-9/1478966_821060597972714_4322225472945036248_n.jpg?oh=114bd7579e4f4d8b61f893d80d240888&oe=55D15783&__gda__=1440886461_f5199777fe5379f3b7190b41cf9451c2" width="763" height="168"> 
+<img src="https://scontent-gru1-1.xx.fbcdn.net/hphotos-xtp1/v/t1.0-9/11165261_821057311306376_5575325587117947385_n.jpg?oh=9680b172eeca93fec1f3d0125e60116b&oe=564C51D3" width="763"> 
+>**Figura 5**
+
+3.Selecione o arquivo desejado, na aba “**Ação**” clique em “**Remover Apresentação dos módulos selecionados**”, em seguida no botão “**Salvar**”. Então confirme a exclusão.(Figura 6)
+<img src="https://fbcdn-sphotos-f-a.akamaihd.net/hphotos-ak-xtp1/v/t1.0-9/1478966_821060597972714_4322225472945036248_n.jpg?oh=994cf5723939f6ccd554eebd0cd71bbb&oe=5647FE83&__gda__=1448529014_2fcfd001e69dadf09ead6eb6942c325b" width="763"> 
 >**Figura 6**
-
-3.Selecione o arquivo desejado, na aba “**Ação**” clique em “**Remover Apresentação dos módulos selecionados**”, em seguida no botão “**Ir**”. Então confirme a exclusão.
 
 
 ***
-# > Apresentação
+# > Apresentações
 
-### Adicionar Apresentação
+### Adicionar Apresentações
 
-1.Para adicionar Apresentação, clique no botão “**Adicionar**” (selecionado de vermelho), como na Figura 7.
+1.Para adicionar Apresentações, clique no botão “**Adicionar**” (selecionado de vermelho), como na Figura 7.
 
-<img src="https://fbcdn-sphotos-c-a.akamaihd.net/hphotos-ak-xfp1/v/t1.0-9/11245496_821061921305915_7957720527846295829_n.jpg?oh=93c99105e34cfa6ded25e3498aa0a7f0&oe=55DEB0BA&__gda__=1439831347_56af14347b57db36a56201cb3b8d46cf" width="763" height="327"> 
+<img src="https://fbcdn-sphotos-a-a.akamaihd.net/hphotos-ak-xpf1/v/t1.0-9/11245496_821061921305915_7957720527846295829_n.jpg?oh=3bdaf394ca1e35e995cc7d976d880bce&oe=565557BA&__gda__=1451367632_4897c57f057b8b5d9ba5f8fe11bcf847" width="763"> 
 >**Figura 7**
 
 
 2.A seguinte tela aparecerá(Figura 8).
 
-<img src="https://scontent-gru.xx.fbcdn.net/hphotos-xaf1/v/t1.0-9/11082535_821062387972535_1339537019567295873_n.jpg?oh=1bcf4ac7d0705fb3573d8a007cbc7ff0&oe=55C19CD0" width="763" height="401"> 
+<img src="https://scontent-gru1-1.xx.fbcdn.net/hphotos-xaf1/v/t1.0-9/11082535_821062387972535_1339537019567295873_n.jpg?oh=d723364d98c11dbbfde657b02b4b2fe7&oe=563843D0" width="763"> 
 >**Figura 8**
 
 
@@ -93,31 +89,28 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 
 
 
-### Modificar Apresentação 
+### Modificar Apresentações
 
-1.Para modificar **Apresentação dos módulos**, clique no botão “**Modificar**” (selecionado de vermelho), como na Figura 9.
+1.Para modificar **Apresentações**, clique no botão “**Modificar**” (selecionado de vermelho), como na Figura 9.
 
-<img src="https://fbcdn-sphotos-g-a.akamaihd.net/hphotos-ak-xpa1/v/t1.0-9/10733986_821063971305710_3204802839725472046_n.jpg?oh=eb6281333eb034362da90d52f02b2b06&oe=55D5BEA2&__gda__=1438828314_f7de79f11897e35d982b0212b75b5b24" width="763" height="326"> 
+<img src="https://fbcdn-sphotos-e-a.akamaihd.net/hphotos-ak-xpa1/v/t1.0-9/10733986_821063971305710_3204802839725472046_n.jpg?oh=72f0aaf72ece0a13634dae3891706a31&oe=564C65A2&__gda__=1446604314_c95d8230293477670a91104f2325a7a4" width="763"> 
 >**Figura 9**
 
-2.A seguinte tela aparecerá, selecione o arquivo desejado(Figura 10).
-
-<img src="https://fbcdn-sphotos-f-a.akamaihd.net/hphotos-ak-xpt1/v/t1.0-9/10407207_821066027972171_1515277046873379348_n.jpg?oh=86c4813b2fb4a8dc4a6a71dc204e4517&oe=55C0F383&__gda__=1439413639_ed28373528eb67440fcc94bfcec861ed" width="763" height="213"> 
->**Figura 10**
-
-3.Uma tela semelhante ao adicionar **Apresentação** aparecerá. Basta modificar os campos solicitados, evitando deixar algum em branco, em seguida clique no botão azul “**Salvar**” na parte inferior direita da aplicação.
+2.Uma tela semelhante ao adicionar **Apresentações** aparecerá. Basta modificar os campos solicitados, evitando deixar algum em branco, em seguida clique no botão azul “**Salvar**” na parte inferior direita da aplicação.
 
 
 
-### Apagar Apresentação 
+### Apagar Apresentações
 
-1.Para apagar uma Apresentação, clique no botão “**Modificar**” (selecionado de vermelho), como na Figura 9.
+1.Para apagar uma Apresentações, clique no botão “**Modificar**” (selecionado de vermelho), como na Figura 9.
 
 2.Selecione o arquivo desejado.
-<img src="https://scontent-gru.xx.fbcdn.net/hphotos-xat1/v/t1.0-9/11219250_821068671305240_1534913134621685516_n.jpg?oh=df7ec837c248d0f0977f90620f2df403&oe=55C7BE9D" width="763" height="216"> 
->**Figura 11**
+<img src="https://fbcdn-sphotos-a-a.akamaihd.net/hphotos-ak-xtp1/v/t1.0-9/10407207_821066027972171_1515277046873379348_n.jpg?oh=c514ef0f4041f674312bd10f4e1277d6&oe=56379A83&__gda__=1446995381_bc44894da9ecd199e45aa3e2faf0ee47" width="763"> 
+>**Figura 10**
 
-3.Selecione o arquivo desejado, na aba “**Ação**” clique em “**Remover Apresentação selecionados**”, em seguida no botão “**Ir**”. Então confirme a exclusão.
+3.Selecione o arquivo desejado, na aba “**Ação**” clique em “**Remover Apresentações selecionados**”, em seguida no botão “**Salvar**”. Então confirme a exclusão.
+<img src="https://scontent-gru1-1.xx.fbcdn.net/hphotos-xat1/v/t1.0-9/11219250_821068671305240_1534913134621685516_n.jpg?oh=e8b28309a866f66bbde26ce027729990&oe=563E659D" width="763"> 
+>**Figura 11**
 
 
 ***
@@ -168,11 +161,11 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 ### Adicionar Diretrizes
 
 1.Para adicionar Diretrizes, clique no botão “**Adicionar**” (selecionado de vermelho), como na Figura 17.
-<img src="https://scontent-gru.xx.fbcdn.net/hphotos-xpa1/v/t1.0-9/10354166_821069854638455_4044948425187648403_n.jpg?oh=cc74f1e73f4feea6f06c51ecc69dfc65&oe=55C5AFF5" width="763" height="327"> 
+<img src="https://scontent-gru1-1.xx.fbcdn.net/hphotos-xfa1/v/t1.0-9/10354166_821069854638455_4044948425187648403_n.jpg?oh=5aca193dd5f6ecb5ca5849d2f28081a4&oe=563C56F5" width="763"> 
 >**Figura 17**
 
 2.A seguinte tela aparecerá(Figura 18).
-<img src="https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xfp1/v/t1.0-9/11203255_821070501305057_5779085052151263648_n.jpg?oh=caf95ba1c27724a60932f40af9fb7bdf&oe=55D41C56&__gda__=1438681311_769db0046d5eeec8cccb05f21fd46fdd" width="763" height="279"> 
+<img src="https://fbcdn-sphotos-a-a.akamaihd.net/hphotos-ak-xpf1/v/t1.0-9/11203255_821070501305057_5779085052151263648_n.jpg?oh=589e0d26bc7ae0a3f936db49cc011a66&oe=564AC356&__gda__=1451301948_5e319418d3a63881c8f9fbbd4cfbfd5e" width="763"> 
 >**Figura 18**
 
 3.Preencha os campos solicitados, evitando deixar algum em branco e clique no botão azul “**Salvar**” na parte inferior direita da aplicação.
@@ -182,12 +175,11 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 ### Modificar Diretrizes
 
 1.Para modificar Diretrizes, clique no botão “**Modificar**” (selecionado de vermelho), como na Figura 19.
-
-<img src="https://fbcdn-sphotos-g-a.akamaihd.net/hphotos-ak-xpt1/v/t1.0-9/11167793_821071234638317_8588552987378333008_n.jpg?oh=9eadd8281eacfbfdb0395a14a9c630ac&oe=55D26032&__gda__=1439519286_9031ad8533a77b20a1b406f70f47787e" width="763" height="327"> 
+<img src="https://fbcdn-sphotos-a-a.akamaihd.net/hphotos-ak-xpt1/v/t1.0-9/11167793_821071234638317_8588552987378333008_n.jpg?oh=5d9fa61252ebde00d7706f635ec73a46&oe=56490732&__gda__=1447295286_6dbcb625cf47d33c6f40cd339d314e92" width="763" height="327"> 
 >**Figura 19**
 
 2.A seguinte tela aparecerá, selecione o arquivo desejado.
-<img src="https://fbcdn-sphotos-a-a.akamaihd.net/hphotos-ak-xpa1/v/t1.0-9/11188279_821071737971600_602610707940391644_n.jpg?oh=ec90d3aeb4da329684b78eaeb0b26e83&oe=55CA2EFB&__gda__=1439951558_d5a0ccb409e791268092cc00da4db13f" width="763" height="167"> 
+<img src="https://fbcdn-sphotos-e-a.akamaihd.net/hphotos-ak-xaf1/v/t1.0-9/11188279_821071737971600_602610707940391644_n.jpg?oh=3187ea6c72bf87be77fde40cddf8624a&oe=5640D5FB&__gda__=1446650245_5255b57dabaf6e6bb3303639c1f02a99" width="763" height="167"> 
 >**Figura 20**
 
 3.Uma tela semelhante ao adicionar Diretrizes aparecerá. Basta modificar os campos solicitados, evitando deixar algum em branco, em seguida clique no botão azul “**Salvar**” na parte inferior direita da aplicação.
@@ -199,7 +191,7 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 1.Para apagar uma Diretriz, clique no botão “**Modificar**” (selecionado de vermelho), como na Figura 19.
 
 2.Selecione o arquivo desejado.
-<img src="https://scontent-gru.xx.fbcdn.net/hphotos-xap1/v/t1.0-9/10357812_821074427971331_4085039754657154190_n.jpg?oh=b1914767bbfd286e1d98408bbd7c6130&oe=55C44286" width="763" height="232"> 
+<img src="https://scontent-gru1-1.xx.fbcdn.net/hphotos-xfp1/v/t1.0-9/10357812_821074427971331_4085039754657154190_n.jpg?oh=ccb0c64602155257ee79668624b7cdf2&oe=563AE986" width="763"> 
 >**Figura 20**
 
 3.Selecione o arquivo desejado, na aba “**Ação**” clique em “**Remover Diretrizes selecionados**”, em seguida no botão “**Salvar**”. Então confirme a exclusão.
@@ -249,13 +241,13 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 
 ### Adicionar Modelos de Arquitetura
 
-1.Para adicionar **Modelos de Arquitetura**, clique no botão “**Adicionar**” (selecionado de vermelho), como na Figura 17.
-<img src="https://fbcdn-sphotos-d-a.akamaihd.net/hphotos-ak-xap1/v/t1.0-9/11150697_821075977971176_8219001162000528938_n.jpg?oh=6e7787b4b40f38715a5fc88fd46e6970&oe=560C04A8&__gda__=1440590452_c83193c32b2d0c3149110651c437d6aa" width="763" height="327"> 
->**Figura 17**
+1.Para adicionar **Modelos de Arquitetura**, clique no botão “**Adicionar**” (selecionado de vermelho), como na Figura 24.
+<img src="https://fbcdn-sphotos-b-a.akamaihd.net/hphotos-ak-xpt1/v/t1.0-9/11150697_821075977971176_8219001162000528938_n.jpg?oh=35e54c3bc892114fed4fd578e8d003f3&oe=5682ABA8&__gda__=1446707884_85640c9bc1c9374c1b6f2643e8eb7191" width="763"> 
+>**Figura 24**
 
-2.A seguinte tela aparecerá(Figura 18).
-<img src="https://fbcdn-sphotos-b-a.akamaihd.net/hphotos-ak-xap1/v/t1.0-9/11205963_821076794637761_4013992656690783305_n.jpg?oh=71d1781d852b900a3edd637901c3da39&oe=55BFB36C&__gda__=1440232368_7a0341e7530fc4d4244304302225d73d" width="498" height="694"> 
->**Figura 18**
+2.A seguinte tela aparecerá(Figura 25).
+<img src="https://fbcdn-sphotos-g-a.akamaihd.net/hphotos-ak-xpt1/v/t1.0-9/11205963_821076794637761_4013992656690783305_n.jpg?oh=0276fb36190fd5158a79052c4d3fcb5d&oe=56365A6C&__gda__=1448104552_d1e9bc305d17318200d26adb4fe8165d" width="498"> 
+>**Figura 25**
 
 3.Preencha os campos solicitados, evitando deixar algum em branco e clique no botão azul “**Salvar**” na parte inferior direita da aplicação.
 
@@ -263,13 +255,13 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 
 ### Modificar Modelos de Arquitetura
 
-1.Para modificar Modelos de Arquitetura, clique no botão “**Modificar**” (selecionado de vermelho), como na Figura 19.
-<img src="https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xtp1/v/t1.0-9/11062140_821077554637685_5901815438711478603_n.jpg?oh=de047e699d39c9e48da09898e35d3bbf&oe=55DDD2DC&__gda__=1440279018_650ea80c131095ec9f5a08cf26c2bc96" width="762" height="328"> 
->**Figura 19**
+1.Para modificar Modelos de Arquitetura, clique no botão “**Modificar**” (selecionado de vermelho), como na Figura 26.
+<img src="https://fbcdn-sphotos-b-a.akamaihd.net/hphotos-ak-xpt1/v/t1.0-9/11062140_821077554637685_5901815438711478603_n.jpg?oh=60f0decbc0cac96aac93dd222fbe8b76&oe=565479DC&__gda__=1447580120_fa27909aebfe11508e054c57b7aa439c" width="762"> 
+>**Figura 26**
 
 2.A seguinte tela aparecerá, selecione o arquivo desejado.
-<img src="https://scontent-gru.xx.fbcdn.net/hphotos-xta1/v/t1.0-9/11146534_821079277970846_7597585126206467940_n.jpg?oh=62986bb42a3a1b0bec75ceb07d188129&oe=55DD1146" width="764" height="198"> 
->**Figura 20**
+<img src="https://scontent-gru1-1.xx.fbcdn.net/hphotos-xap1/v/t1.0-9/11146534_821079277970846_7597585126206467940_n.jpg?oh=bf097dbd0f81e76cddc3c37cafc08a11&oe=5653B846" width="764" height="198"> 
+>**Figura 27**
 
 3.Uma tela semelhante ao adicionar **Modelo de Arquitetura** aparecerá. Basta modificar os campos solicitados, evitando deixar algum em branco, em seguida clique no botão azul “**Salvar**” na parte inferior direita da aplicação.
 
@@ -277,14 +269,13 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 
 ### Apagar Modelos de Arquitetura
 
-1.Para apagar alguns **Modelos de Arquitetura**, clique no botão “**Modificar**” (selecionado de vermelho), como visto na Figura 19.
+1.Para apagar alguns **Modelos de Arquitetura**, clique no botão “**Modificar**” (selecionado de vermelho), como visto na Figura 26.
 
 2.Selecione o arquivo desejado.
-<img src="https://scontent-gru.xx.fbcdn.net/hphotos-xpa1/v/t1.0-9/11209717_821080051304102_7536444405638254952_n.jpg?oh=9d8d81459c3009af0403d23b57234451&oe=55DFD084" width="764" height="199"> 
->**Figura 21**
+<img src="https://scontent-gru1-1.xx.fbcdn.net/hphotos-xpf1/v/t1.0-9/11209717_821080051304102_7536444405638254952_n.jpg?oh=bc0e15a7ba6b800a83e49e56340a4631&oe=56567784" width="764" height="199"> 
+>**Figura 27**
 
-
-3.Selecione o arquivo desejado, na aba “**Ação**” clique em “**Remover Modelos de Arquitetura selecionados**”, em seguida no botão “**Ir**”. Então confirme a exclusão.
+3.Selecione o arquivo desejado, na aba “**Ação**” clique em “**Remover Modelos de Arquitetura selecionados**”, em seguida no botão “**Salvar**”. Então confirme a exclusão.
 
 
 ***
@@ -292,17 +283,17 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 
 ### Adicionar Modelos de Arquitetura Avaliação
 
-1.Para adicionar** Modelos de Arquitetura Avaliação**, clique no botão “**Adicionar**” (selecionado de vermelho), como visto na Figura 22.
-<img src="https://fbcdn-sphotos-a-a.akamaihd.net/hphotos-ak-xaf1/v/t1.0-9/11193378_821080834637357_2367526201173691050_n.jpg?oh=4432c23d96046ac4e631f75e41297b29&oe=55E209E1&__gda__=1438857808_24c85e8047a3f80a77ea21d1847487b8" width="764" height="327"> 
->**Figura 22**
+1.Para adicionar** Modelos de Arquitetura Avaliação**, clique no botão “**Adicionar**” (selecionado de vermelho), como visto na Figura 28.
+<img src="https://scontent-gru1-1.xx.fbcdn.net/hphotos-xfa1/v/t1.0-9/11193378_821080834637357_2367526201173691050_n.jpg?oh=42158d4ff46332d8a60e2b00dc3e5694&oe=56803DE1" width="764" height="327"> 
+>**Figura 28**
 
-2.A seguinte tela aparecerá(Figura 23).
+2.A seguinte tela aparecerá(Figura 29).
 <img src="https://fbcdn-sphotos-g-a.akamaihd.net/hphotos-ak-xfp1/v/t1.0-9/11245492_821083387970435_5830722452188351610_n.jpg?oh=2d92e44c753af2c594e0a2cb0d5dba7b&oe=55DDDF1D&__gda__=1439824532_0825b4691cc4d00f8c1542d6873ab735" width="765" height="556"> 
 
 <img src="https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xfp1/v/t1.0-9/11203273_821083554637085_7616105305478410134_n.jpg?oh=568101c9c9a4af6d20c041c507b80e36&oe=55C70D5A&__gda__=1438896083_0b2f68bce7bcbc1e901f9d6acd961708" width="765" height="556"> 
 
 <img src="https://fbcdn-sphotos-b-a.akamaihd.net/hphotos-ak-xap1/v/t1.0-9/11245486_821083677970406_566514532330964466_n.jpg?oh=5eccf2ad52b0e0ddda425dd0eccfd4a6&oe=55D99575&__gda__=1440363068_6042553c3d60698741f33e64be45db56" width="764" height="236"> 
->**Figura 23**
+>**Figura 29**
 
 3.Preencha os campos solicitados, evitando deixar algum em branco e clique no botão azul “**Salvar**” na parte inferior direita da aplicação.
 
@@ -310,29 +301,29 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 
 ### Modificar Modelos de Arquitetura Avaliação
 
-1.Para modificar **Modelos de Arquitetura Avaliação**, clique no botão “**Modificar**” (selecionado de vermelho), como na Figura 24.
+1.Para modificar **Modelos de Arquitetura Avaliação**, clique no botão “**Modificar**” (selecionado de vermelho), como na Figura 30.
 
-<img src="https://fbcdn-sphotos-c-a.akamaihd.net/hphotos-ak-xfa1/v/t1.0-9/11205005_821085067970267_2303842805426398785_n.jpg?oh=2f64e19ed45a41af8ba87aabf8377f62&oe=55BF8653&__gda__=1439303269_224b3b969eea3d5f31024543bc53346d" width="764" height="327"> 
->**Figura 24**
+<img src="https://scontent-gru1-1.xx.fbcdn.net/hphotos-xpf1/v/t1.0-9/11205005_821085067970267_2303842805426398785_n.jpg?oh=6de7b17fa0d8cfe3c48b2bcfc8dd00b0&oe=56362D53" width="764" height="327"> 
+>**Figura 30**
 
 2.A seguinte tela aparecerá, selecione o arquivo desejado.
 
 <img src="https://fbcdn-sphotos-e-a.akamaihd.net/hphotos-ak-xpf1/v/t1.0-9/11203273_821085457970228_5942397319343216600_n.jpg?oh=17524062d57e72be379973f2c7b11c74&oe=55CED10E&__gda__=1438787940_1a35576e271517bb2fc8a91572f2684a" width="764" height="197"> 
->**Figura 25**
+>**Figura 31**
 
 3.Uma tela semelhante ao adicionar “**Modelo de Arquitetura de Avaliação**” aparecerá. Basta modificar os campos solicitados, evitando deixar algum em branco, em seguida clique no botão azul “**Salvar**” na parte inferior direita da aplicação.
 
 
 
 ### Apagar Modelos de Arquitetura Avaliação
-1.Para apagar alguns Modelos de Arquitetura Avaliação, clique no botão “Modificar” (selecionado de vermelho), como visto na Figura 24.
+1.Para apagar alguns Modelos de Arquitetura Avaliação, clique no botão “Modificar” (selecionado de vermelho), como visto na Figura 30.
 
 2.Selecione o arquivo desejado.
 
-3.Selecione o arquivo desejado, na aba “**Ação**” clique em “**Remover Modelos de Arquitetura Avaliação selecionados**”, em seguida no botão “**Ir**”. Então confirme a exclusão.
+3.Selecione o arquivo desejado, na aba “**Ação**” clique em “**Remover Modelos de Arquitetura Avaliação selecionados**”, em seguida no botão “**Salvar**”. Então confirme a exclusão.
 
-<img src="https://fbcdn-sphotos-a-a.akamaihd.net/hphotos-ak-xfp1/v/t1.0-9/10646902_821204907958283_9025355794822775345_n.jpg?oh=e2eb540053eb4f2bb634531d97175281&oe=55C521AD&__gda__=1439779876_9d9ea15a3e433c3b533332623fcdf00d" width="764" height="197"> 
->**Figura 26**
+<img src="https://fbcdn-sphotos-b-a.akamaihd.net/hphotos-ak-frc3/v/t1.0-9/10646902_821204907958283_9025355794822775345_n.jpg?oh=92bd206671ab0d61c84206206cc68852&oe=563BC8AD&__gda__=1448583869_c6c40bfd8b1ae5c883ca3874b228b9d3" width="764" height="197"> 
+>**Figura 32**
 
 
 ***
