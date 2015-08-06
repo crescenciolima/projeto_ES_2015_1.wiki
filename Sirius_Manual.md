@@ -306,12 +306,7 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 <img src="https://scontent-gru1-1.xx.fbcdn.net/hphotos-xpf1/v/t1.0-9/11205005_821085067970267_2303842805426398785_n.jpg?oh=6de7b17fa0d8cfe3c48b2bcfc8dd00b0&oe=56362D53" width="764" height="327"> 
 >**Figura 33**
 
-2.A seguinte tela aparecerá, selecione o arquivo desejado.
-
-<img src="https://fbcdn-sphotos-e-a.akamaihd.net/hphotos-ak-xpf1/v/t1.0-9/11203273_821085457970228_5942397319343216600_n.jpg?oh=17524062d57e72be379973f2c7b11c74&oe=55CED10E&__gda__=1438787940_1a35576e271517bb2fc8a91572f2684a" width="764" height="197"> 
->**Figura 34**
-
-3.Uma tela semelhante ao adicionar “**Modelo de Arquitetura de Avaliação**” aparecerá. Basta modificar os campos solicitados, evitando deixar algum em branco, em seguida clique no botão azul “**Salvar**” na parte inferior direita da aplicação.
+2.Uma tela semelhante ao adicionar “**Modelo de Arquitetura de Avaliação**” aparecerá. Basta modificar os campos solicitados, evitando deixar algum em branco, em seguida clique no botão azul “**Salvar**” na parte inferior direita da aplicação.
 
 
 
@@ -323,7 +318,7 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 3.Selecione o arquivo desejado, na aba “**Ação**” clique em “**Remover Modelos de Arquitetura Avaliação selecionados**”, em seguida no botão “**Salvar**”. Então confirme a exclusão.
 
 <img src="https://fbcdn-sphotos-b-a.akamaihd.net/hphotos-ak-frc3/v/t1.0-9/10646902_821204907958283_9025355794822775345_n.jpg?oh=92bd206671ab0d61c84206206cc68852&oe=563BC8AD&__gda__=1448583869_c6c40bfd8b1ae5c883ca3874b228b9d3" width="764" height="197"> 
->**Figura 35**
+>**Figura 34**
 
 
 ***
@@ -331,15 +326,15 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 
 ### Adicionar Módulos Catalog
 
-1.Para adicionar Módulos Catalog, clique no botão “Adicionar” (selecionado de vermelho), como visto na Figura 36.
+1.Para adicionar Módulos Catalog, clique no botão “Adicionar” (selecionado de vermelho), como visto na Figura 35.
 
 <img src="https://scontent-gru.xx.fbcdn.net/hphotos-xap1/v/t1.0-9/11218796_821268204618620_6684195526702507835_n.jpg?oh=c372aefc1de2b0d617a43f0945416f7a&oe=55E1E390" width="764" height="327"> 
->**Figura 36**
+>**Figura 35**
 
-2.A tela na Figura 37 aparecerá.
+2.A tela na Figura 36 aparecerá.
 
 <img src="https://fbcdn-sphotos-f-a.akamaihd.net/hphotos-ak-xap1/v/t1.0-9/11146521_821273664618074_6628468860491848015_n.jpg?oh=fd89ac90865d1eb91d939569d218d007&oe=55E12CD0&__gda__=1440307980_70ff18c9058fb06edffb24aa3860f340" width="764" height="471"> 
->**Figura 37**
+>**Figura 36**
 
 3.Preencha os campos solicitados, evitando deixar algum em branco e clique no botão azul “**Salvar**” na parte inferior direita da aplicação.
 
@@ -347,16 +342,16 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 
 ### Modificar Módulos Catalog
 
-1.Para modificar **Módulos Catalog**, clique no botão “**Modificar**” (selecionado de vermelho), como na Figura 38.
+1.Para modificar **Módulos Catalog**, clique no botão “**Modificar**” (selecionado de vermelho), como na Figura 37.
 
 <img src="https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xpt1/v/t1.0-9/11137114_821278611284246_2660957085824493661_n.jpg?oh=d22063dae0bfa61778fbc9cd441f17f2&oe=55C937B0&__gda__=1439835572_5fe2bf9b5f6f2e685f40fb5941e7b081" width="764" height="326"> 
->**Figura 38**
+>**Figura 37**
 
 
-2.A seguinte tela na Figura 39, selecione o arquivo desejado.
+2.A seguinte tela na Figura 38, selecione o arquivo desejado.
 
 <img src="https://scontent-gru.xx.fbcdn.net/hphotos-xfp1/v/t1.0-9/22314_821279181284189_4197566047852291585_n.jpg?oh=b2cdc399a861f989180db445d2bd29bf&oe=55D1324E" width="764" height="193"> 
->**Figura 39**
+>**Figura 38**
 
 3.Uma tela semelhante ao adicionar “**Módulo Catalog**” aparecerá. Basta modificar os campos solicitados, evitando deixar algum em branco, em seguida clique no botão azul “**Salvar**” na parte inferior direita da aplicação.
 
@@ -364,14 +359,14 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 
 ### Apagar Módulos Catalog
 
-1.Para apagar **Módulos Catalog**, clique no botão “**Modificar**” (selecionado de vermelho), como na Figura 38.
+1.Para apagar **Módulos Catalog**, clique no botão “**Modificar**” (selecionado de vermelho), como na Figura 37.
 
 2.Selecione o arquivo desejado.
 
 3.Selecione o arquivo desejado, na aba “**Ação**” clique em “**Remover Módulos Catalog selecionados**”, em seguida no botão “**Salvar**”. Então confirme a exclusão.
 
 <img src="https://fbcdn-sphotos-g-a.akamaihd.net/hphotos-ak-xpa1/v/t1.0-9/11165164_821280687950705_6465393680738657512_n.jpg?oh=1d74eb390c53bd4d67b89b18f72bf871&oe=55BF8328&__gda__=1440603024_05a4cf088d2654ac1c1fa8fc8e5372ab" width="764" height="198"> 
->**Figura 40**
+>**Figura 39**
 
 
 ***
@@ -379,15 +374,15 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 
 ### Adicionar Visões Atuais Comportamentais
 
-1.Para adicionar Visões Atuais Comportamentais, clique no botão “**Adicionar**” (selecionado de vermelho), como visto na Figura 41.
+1.Para adicionar Visões Atuais Comportamentais, clique no botão “**Adicionar**” (selecionado de vermelho), como visto na Figura 40.
 
 <img src="https://scontent-gru.xx.fbcdn.net/hphotos-xfp1/v/t1.0-9/1377258_821281877950586_3094937578834369723_n.jpg?oh=35d6d2ede943dd3cfa81dbfab61548ad&oe=55D323BC" width="764" height="327"> 
->**Figura 41**
+>**Figura 40**
 
-2.A tela na Figura 42 aparecerá.
+2.A tela na Figura 41 aparecerá.
 
 <img src="https://scontent-gru.xx.fbcdn.net/hphotos-xtf1/v/t1.0-9/11070497_821282611283846_5081775538431242838_n.jpg?oh=29a83fc8bbcb8ae2982236e0d5eced3b&oe=55D7B0A4" width="389" height="520"> 
->**Figura 42**
+>**Figura 41**
 
 3.Preencha os campos solicitados, evitando deixar algum em branco e clique no botão azul “**Salvar**” na parte inferior direita da aplicação.
 
@@ -395,15 +390,15 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 
 ### Modificar Visões Atuais Comportamentais
 
-1.Para modificar Visões Atuais Comportamentais, clique no botão “**Modificar**” (selecionado de vermelho), como visto na Figura 43.
+1.Para modificar Visões Atuais Comportamentais, clique no botão “**Modificar**” (selecionado de vermelho), como visto na Figura 42.
 
 <img src="https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xpf1/v/t1.0-9/603735_821284467950327_7847089847224740088_n.jpg?oh=9b9eb31e8a342653c53746bca1837b76&oe=55DC7831&__gda__=1438860509_e593a52df05509af64f04cb84fcbc992" width="763" height="327"> 
->**Figura 43**
+>**Figura 42**
 
-2.A seguinte tela aparecerá(Figura 44), selecione o arquivo desejado.
+2.A seguinte tela aparecerá(Figura 43), selecione o arquivo desejado.
 
 <img src="https://scontent-gru.xx.fbcdn.net/hphotos-xap1/v/t1.0-9/19310_821287407950033_6852152200934224749_n.jpg?oh=55563442311ecce4116e155e8944ec19&oe=55DDEF31" width="856" height="226"> 
->**Figura 44**
+>**Figura 43**
 
 3.Uma tela semelhante ao adicionar “**Visão Atual Comportamental**” aparecerá. Basta modificar os campos solicitados, evitando deixar algum em branco, em seguida clique no botão azul “**Salvar**” na parte inferior direita da aplicação.
 
@@ -411,14 +406,14 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 
 ### Apagar Visões Atuais Comportamentais
 
-1.Para apagar **Visões Atuais Comportamentais**, clique no botão “**Modificar**” (selecionado de vermelho), como visto na Figura 43.
+1.Para apagar **Visões Atuais Comportamentais**, clique no botão “**Modificar**” (selecionado de vermelho), como visto na Figura 42.
 
 2.Selecione o arquivo desejado.
 
 3.Selecione o arquivo desejado, na aba “**Ação**” clique em “**Remover Visões Atuais Comportamentais selecionados**”, em seguida no botão “**Salvar**”. Então confirme a exclusão.(Figura 45)
 
 <img src="https://fbcdn-sphotos-c-a.akamaihd.net/hphotos-ak-xft1/v/t1.0-9/10592883_821288847949889_9057507382196929057_n.jpg?oh=112b38c1f4c081ee33d79bd4fa2adb93&oe=55C02EC7&__gda__=1440778317_e73bb5a699b0971c5fe89824a130c573" width="858" height="226"> 
->**Figura 45**
+>**Figura 44**
 
 
 ***
@@ -426,15 +421,15 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 
 ### Adicionar Visões Comportamentais
 
-1.Para adicionar **Visões Comportamentais**, clique no botão “**Adicionar**” (selecionado de vermelho), como visto na Figura 46.
+1.Para adicionar **Visões Comportamentais**, clique no botão “**Adicionar**” (selecionado de vermelho), como visto na Figura 45.
 
 <img src="https://fbcdn-sphotos-e-a.akamaihd.net/hphotos-ak-xpa1/v/t1.0-9/10689457_821289521283155_8471104957889965067_n.jpg?oh=65db1324dd47c3846876542979e4cf02&oe=55CD47D3&__gda__=1439093867_6d71483429370726d86ef68ab5e6262c" width="763" height="327"> 
->**Figura 46**
+>**Figura 45**
 
-2.A seguinte tela na Figura 47 aparecerá.
+2.A seguinte tela na Figura 46 aparecerá.
 
 <img src="https://fbcdn-sphotos-g-a.akamaihd.net/hphotos-ak-xpa1/v/t1.0-9/11156179_821289984616442_4270335307444667010_n.jpg?oh=19b92652b5443526e18316d99c984d2a&oe=55C2933B&__gda__=1439635075_aec78605f812d6eabef082347b3dd53f" width="763" height="568"> 
->**Figura 47**
+>**Figura 46**
 
 3.Preencha os campos solicitados, evitando deixar algum em branco e clique no botão azul “**Salvar**” na parte inferior direita da aplicação.
 
@@ -442,15 +437,15 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 
 ### Modificar Visões Comportamentais
 
-1.Para modificar Visões Comportamentais, clique no botão “**Modificar**” (selecionado de vermelho), como visto na Figura 48.
+1.Para modificar Visões Comportamentais, clique no botão “**Modificar**” (selecionado de vermelho), como visto na Figura 47.
 
 <img src="https://fbcdn-sphotos-a-a.akamaihd.net/hphotos-ak-xpa1/v/t1.0-9/11233553_821291121282995_8115334022543708093_n.jpg?oh=0a7188e51bc0ae1f8e9f5899fec10c24&oe=55C1DF9D&__gda__=1440548901_b5f610bcfbb19e2c3f84cc7f28578861" width="763" height="327"> 
->**Figura 48**
+>**Figura 47**
 
-2.A seguinte tela aparecerá(Figura 49), selecione o arquivo desejado.
+2.A seguinte tela aparecerá(Figura 48), selecione o arquivo desejado.
 
 <img src="https://fbcdn-sphotos-b-a.akamaihd.net/hphotos-ak-xta1/v/t1.0-9/11251632_821291911282916_3350447605641212124_n.jpg?oh=18cef5c0a0a6f35198691a2f08a36660&oe=55C10FAF&__gda__=1438997798_1adf68565a5e443df947e16d13ee937e" width="763" height="169"> 
->**Figura 49**
+>**Figura 48**
 
 3.Uma tela semelhante ao adicionar “**Visão Comportamental**” aparecerá. Basta modificar os campos solicitados, evitando deixar algum em branco, em seguida clique no botão azul “**Salvar**” na parte inferior direita da aplicação.
 
@@ -458,14 +453,14 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 
 ### Apagar Visões Comportamentais
 
-1. Para apagar **Visões Comportamentais**, clique no botão “**Modificar**” (selecionado de vermelho), como visto na Figura 48.
+1. Para apagar **Visões Comportamentais**, clique no botão “**Modificar**” (selecionado de vermelho), como visto na Figura 47.
 
 2.Selecione o arquivo desejado.
 
 3.Selecione o arquivo desejado, na aba “**Ação**” clique em “**Remover Visões Comportamentais selecionados**”, em seguida no botão “**Salvar**”. Então confirme a exclusão.
 
 <img src="https://scontent-gru.xx.fbcdn.net/hphotos-xap1/v/t1.0-9/11000708_821292764616164_9189757341790962242_n.jpg?oh=c3a7761d8b6f847730649f4c3e324c7c&oe=55C1DDAB" width="858" height="196"> 
->**Figura 50**
+>**Figura 49**
 
 
 
@@ -474,31 +469,31 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 
 ### Adicionar Visões de Implementação
 
-1.Para adicionar Visões de Implementação, clique no botão “**Adicionar**” (selecionado de vermelho), como visto na Figura 51.
+1.Para adicionar Visões de Implementação, clique no botão “**Adicionar**” (selecionado de vermelho), como visto na Figura 50.
 
 <img src="https://fbcdn-sphotos-a-a.akamaihd.net/hphotos-ak-xtf1/v/t1.0-9/11143122_821293424616098_981658992884474667_n.jpg?oh=0418a2873684a1550502179acb7c3bd8&oe=560C1DC4&__gda__=1439082502_39047d752f1a2cd702eb207397904f79" width="762" height="327"> 
->**Figura 51**
+>**Figura 50**
 
 2.A seguinte tela aparecerá.
 
 3.Preencha os campos solicitados, evitando deixar algum em branco e clique no botão azul “**Salvar**” na parte inferior direita da aplicação.
 
 <img src="https://fbcdn-sphotos-g-a.akamaihd.net/hphotos-ak-xta1/v/t1.0-9/11114260_821294204616020_707751699326085236_n.jpg?oh=3795ebb9fe27a89b77ea49a88aefa51c&oe=55E1F81D&__gda__=1439745059_0e4f3af8ba4078cc9ef1e5db15d7d1fd" width="858" height="594"> 
->**Figura 52**
+>**Figura 51**
 
 
 
 ### Modificar Visões de Implementação
 
-1.Para modificar **Visões de Implementação**, clique no botão “**Modificar**” (selecionado de vermelho), como visto na Figura 53.
+1.Para modificar **Visões de Implementação**, clique no botão “**Modificar**” (selecionado de vermelho), como visto na Figura 52.
 
 <img src="https://fbcdn-sphotos-e-a.akamaihd.net/hphotos-ak-xta1/v/t1.0-9/11246033_821297291282378_6831389497212876341_n.jpg?oh=4fe2e2d003881d3066d12dff2a3fed60&oe=55DD52A4&__gda__=1440066605_aee8ce4e7aba62b4d89ea0a8100c6232" width="763" height="325"> 
->**Figura 53**
+>**Figura 52**
 
-2.A seguinte tela aparecerá(Figura 54), selecione o arquivo desejado.
+2.A seguinte tela aparecerá(Figura 53), selecione o arquivo desejado.
 
 <img src="https://scontent-gru.xx.fbcdn.net/hphotos-xft1/v/t1.0-9/1509963_821297831282324_2860466514349556710_n.jpg?oh=a34a79e84302c29907a9b3e4d77159c9&oe=55C4E33D" width="858" height="199"> 
->**Figura 54**
+>**Figura 53**
 
 3.Uma tela semelhante ao adicionar “**Visão de Implementação**” aparecerá. Basta modificar os campos solicitados, evitando deixar algum em branco, em seguida clique no botão azul “**Salvar**” na parte inferior direita da aplicação.
 
@@ -506,11 +501,11 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 
 ### Apagar Visões de Implementação
 
-1.Para apagar **Visões de Implementação**, clique no botão “**Modificar**” (selecionado de vermelho), como visto na Figura 53.
+1.Para apagar **Visões de Implementação**, clique no botão “**Modificar**” (selecionado de vermelho), como visto na Figura 52.
 
 2.Selecione o arquivo desejado.
 
 3.Selecione o arquivo desejado, na aba “**Ação**” clique em “**Remover Visões de Implementação selecionados**”, em seguida no botão “Salvar”. Então confirme a exclusão.
 
 <img src="https://fbcdn-sphotos-b-a.akamaihd.net/hphotos-ak-xtf1/v/t1.0-9/11039908_821299881282119_7143531719785061849_n.jpg?oh=c4d74f69520daba27a71e3211f70297f&oe=55E1F653&__gda__=1440516872_1e5ce04004c57f9abda5e6c897418362" width="858" height="199"> 
->**Figura 55**
+>**Figura 54**
