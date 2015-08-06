@@ -19,13 +19,12 @@ A classe da equipe CANARY está melhor estruturada porque já contém os atribut
 *_Obs.: Para todas essas alterações é necessário uma nova bateria de testes._*
 
 
-
-<br/><br/>
-
-<img src="https://scontent-gru1-1.xx.fbcdn.net/hphotos-xtp1/v/t1.0-9/11846651_866984426713664_2257912235675418831_n.jpg?oh=063c9455c7ce90008bb30a2a4f18395f&oe=5655AAEF" width="750">
-
+<br/>
+Na figura abaixo pode-se  ver detalhadamente parte do estudo do impacto:
+<img src="https://scontent-gru1-1.xx.fbcdn.net/hphotos-xtp1/v/t1.0-9/11846651_866984426713664_2257912235675418831_n.jpg?oh=063c9455c7ce90008bb30a2a4f18395f&oe=5655AAEF">
 
 
+<br/>
 **Referências**
 
 HATTORI, L.P., **Análise Probabilística de Impacto de Mudanças Baseada em Históricos de Mudanças de Software.** Fevereiro de 2008. 132p. Dissertação - Universidade Federal de Campina Grande. Campina Grande - PB. Disponível em: <http://docs.computacao.ufcg.edu.br/posgraduacao/dissertacoes/2008/Dissertacao_LilePalmaHattori.pdf>
