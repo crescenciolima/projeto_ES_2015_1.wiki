@@ -3,7 +3,7 @@
 Segundo MAIA A análise de impacto de mudanças é o processo que permite identificar as consequências da alteração no programa. A partir disso, as propostas de alterações são enviadas ao analista, responsável por identificar o impacto porque conhece a arquitetura do sistema e pode identificar as alterações necessárias para realizar a mudança proposta. Após o levantamento dos impactos, é aferido o possível esforço para o alcanço dos objetivos. Posteriormente é possível que novos impactos sejam encontrados, representando que a estimativa não estava de acordo com a realidade. (MAIA,2009)
 
 Dessa forma, foi avaliado o que as novas recomendações para o projeto implicariam e o seu grau de dificuldade.
-
+<br/>
 
 
 ### Análise de impacto
