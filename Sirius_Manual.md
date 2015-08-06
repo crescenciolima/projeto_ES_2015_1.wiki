@@ -410,7 +410,7 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 
 2.Selecione o arquivo desejado.
 
-3.Selecione o arquivo desejado, na aba “**Ação**” clique em “**Remover Visões Atuais Comportamentais selecionados**”, em seguida no botão “**Salvar**”. Então confirme a exclusão.(Figura 45)
+3.Selecione o arquivo desejado, na aba “**Ação**” clique em “**Remover Visões Atuais Comportamentais selecionados**”, em seguida no botão “**Salvar**”. Então confirme a exclusão.(Figura 44)
 
 <img src="https://fbcdn-sphotos-c-a.akamaihd.net/hphotos-ak-xft1/v/t1.0-9/10592883_821288847949889_9057507382196929057_n.jpg?oh=112b38c1f4c081ee33d79bd4fa2adb93&oe=55C02EC7&__gda__=1440778317_e73bb5a699b0971c5fe89824a130c573" width="858" height="226"> 
 >**Figura 44**
@@ -428,7 +428,7 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 
 2.A seguinte tela na Figura 46 aparecerá.
 
-<img src="https://fbcdn-sphotos-g-a.akamaihd.net/hphotos-ak-xpa1/v/t1.0-9/11156179_821289984616442_4270335307444667010_n.jpg?oh=19b92652b5443526e18316d99c984d2a&oe=55C2933B&__gda__=1439635075_aec78605f812d6eabef082347b3dd53f" width="763" height="568"> 
+<img src="https://scontent-gru1-1.xx.fbcdn.net/hphotos-xaf1/v/t1.0-9/11156179_821289984616442_4270335307444667010_n.jpg?oh=a5f1339c76f1adf34d0aecda32fe4d6f&oe=56393A3B" width="763" height="568"> 
 >**Figura 46**
 
 3.Preencha os campos solicitados, evitando deixar algum em branco e clique no botão azul “**Salvar**” na parte inferior direita da aplicação.
@@ -439,12 +439,12 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 
 1.Para modificar Visões Comportamentais, clique no botão “**Modificar**” (selecionado de vermelho), como visto na Figura 47.
 
-<img src="https://fbcdn-sphotos-a-a.akamaihd.net/hphotos-ak-xpa1/v/t1.0-9/11233553_821291121282995_8115334022543708093_n.jpg?oh=0a7188e51bc0ae1f8e9f5899fec10c24&oe=55C1DF9D&__gda__=1440548901_b5f610bcfbb19e2c3f84cc7f28578861" width="763" height="327"> 
+<img src="https://scontent-gru1-1.xx.fbcdn.net/hphotos-xfa1/v/t1.0-9/11233553_821291121282995_8115334022543708093_n.jpg?oh=49d922a81b163f037b94900884d124bf&oe=5638869D" width="763" height="327"> 
 >**Figura 47**
 
 2.A seguinte tela aparecerá(Figura 48), selecione o arquivo desejado.
 
-<img src="https://fbcdn-sphotos-b-a.akamaihd.net/hphotos-ak-xta1/v/t1.0-9/11251632_821291911282916_3350447605641212124_n.jpg?oh=18cef5c0a0a6f35198691a2f08a36660&oe=55C10FAF&__gda__=1438997798_1adf68565a5e443df947e16d13ee937e" width="763" height="169"> 
+<img src="https://scontent-gru1-1.xx.fbcdn.net/hphotos-xat1/v/t1.0-9/11251632_821291911282916_3350447605641212124_n.jpg?oh=eab3dd09cd5befceeb2a742595e531a2&oe=5637B6AF" width="763" height="169"> 
 >**Figura 48**
 
 3.Uma tela semelhante ao adicionar “**Visão Comportamental**” aparecerá. Basta modificar os campos solicitados, evitando deixar algum em branco, em seguida clique no botão azul “**Salvar**” na parte inferior direita da aplicação.
@@ -459,7 +459,7 @@ Para fazer o acesso inicial, basta preencher os campos **Username** e **Senha**.
 
 3.Selecione o arquivo desejado, na aba “**Ação**” clique em “**Remover Visões Comportamentais selecionados**”, em seguida no botão “**Salvar**”. Então confirme a exclusão.
 
-<img src="https://scontent-gru.xx.fbcdn.net/hphotos-xap1/v/t1.0-9/11000708_821292764616164_9189757341790962242_n.jpg?oh=c3a7761d8b6f847730649f4c3e324c7c&oe=55C1DDAB" width="858" height="196"> 
+<img src="https://fbcdn-sphotos-b-a.akamaihd.net/hphotos-ak-xfp1/v/t1.0-9/11000708_821292764616164_9189757341790962242_n.jpg?oh=7262f2618982098c9b3bbc3409d0872f&oe=563884AB&__gda__=1451329314_cfd6f49666bcdd6f201bfd5faae78ecf" width="858" height="196"> 
 >**Figura 49**
 
 
