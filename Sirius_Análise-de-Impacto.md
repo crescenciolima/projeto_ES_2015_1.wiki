@@ -9,11 +9,11 @@ Dessa forma, foi avaliado o que as novas recomendações para o projeto implicar
 A equipe Sirius ao avaliar os impactos no projeto chegou aos seguintes resultados:
 <br/>
 <br/>
-* **FAZER A INTEGRAÇÃO DO APÊNDICE A (PROJETO - CANARY =  ModeloArquitetura - SRUS):**
+* **FAZER A INTEGRAÇÃO DO APÊNDICE A (PROJETO - CANARY =  ModeloArquitetura - SRUS):**<br/>
 Com base na existência da funcionalidade referente ao apêndice A em comum entre a equipe SIRIUS e CANARY, se faz necessária à escolha de um que se enquadre aos requisitos do projeto. Essa alteração é considerada como um alto impacto para as classes alteradas. O custo de impacto está na adequação das funcionalidades do Apêndice A da CANARY no módulo SIRIUS nas entidades afetadas. <br/>
-* **SUBSTITURIR OS CAMPOS DE DESCRIÇÃO (TABELA InformacaoArquitetural):**
+* **SUBSTITURIR OS CAMPOS DE DESCRIÇÃO (TABELA InformacaoArquitetural):**<br/>
 A descrição, segundo as informações do material de apoio, é apenas informar o cenário ou determinada fase em que essas informações coletadas. Proporcionando assim um baixo impacto para as classes que serão modificadas. O custo do impacto fica sendo a alteração do campo de descrição para que possa lidar com dados específicos para a descrição. <br/>
-* **APROVEITAR A CLASSE AtributosDeQualidade da CANARY:**
+* **APROVEITAR A CLASSE AtributosDeQualidade da CANARY:**<br/>
 A classe da equipe CANARY está melhor estruturada porque já contém os atributos definidos. Sendo assim, se faz necessário implementar esses atributos numa classe da equipe SIRIUS. Esta alteração de impacto mediano, custará a adequação da forma de atributos de qualidade e atualização da classe impactada.<br/>
 
 *_Obs.: Para todas essas alterações é necessário uma nova bateria de testes._*
