@@ -42,6 +42,8 @@
 ### Data do Teste
 * 04/05/2015
 
+**** 
+
 ### Resultado do Teste
 * Passed
 
@@ -104,6 +106,8 @@
 
 ### Data do Teste
 * 04/05/2015
+
+**** 
 
 ### Resultado do Teste
 * Passed
@@ -168,6 +172,8 @@ a exclusão.
 ### Data do Teste
 * 04/05/2015
 
+**** 
+
 ### Resultado do Teste
 * Passed
 
@@ -228,6 +234,8 @@ a exclusão.
 
 ### Data do Teste
 * 04/05/2015
+
+**** 
 
 ### Resultado do Teste
 * Passed
@@ -292,6 +300,8 @@ a exclusão.
 ### Data do Teste
 * 04/05/2015
 
+**** 
+
 ### Resultado do Teste
 * Passed
 
@@ -355,6 +365,8 @@ a exclusão.
 ### Data do Teste
 * 04/05/2015
 
+**** 
+
 ### Resultado do Teste
 * Passed
 
@@ -416,6 +428,8 @@ que o campo é obrigatório.
 
 ### Data do Teste
 * 04/05/2015
+
+**** 
 
 ### Resultado do Teste
 * Passed
@@ -481,6 +495,8 @@ que o campo é obrigatório.
 ### Data do Teste
 * 04/05/2015
 
+**** 
+
 ### Resultado do Teste
 * Passed
 
@@ -544,6 +560,8 @@ nenhuma das opções se o usuário não for administrador
 ### Data do Teste
 * 04/05/2015
 
+**** 
+
 ### Resultado do Teste
 * Passed
 
@@ -605,6 +623,8 @@ que o campo é obrigatório.
 
 ### Data do Teste
 * 04/05/2015
+
+**** 
 
 ### Resultado do Teste
 * Passed
@@ -670,6 +690,8 @@ que o campo é obrigatório.
 ### Data do Teste
 * 04/05/2015
 
+**** 
+
 ### Resultado do Teste
 * Passed
 
@@ -733,6 +755,8 @@ nenhuma das opções se o usuário não for administrador
 ### Data do Teste
 * 04/05/2015
 
+**** 
+
 ### Resultado do Teste
 * Passed
 
@@ -794,6 +818,8 @@ que o campo é obrigatório.
 
 ### Data do Teste
 * 04/05/2015
+
+**** 
 
 ### Resultado do Teste
 * Passed
@@ -859,6 +885,7 @@ que o campo é obrigatório.
 ### Data do Teste
 * 04/05/2015
 
+**** 
 
 ### Resultado do Teste
 * Passed
@@ -923,6 +950,8 @@ nenhuma das opções se o usuário não for administrador
 ### Data do Teste
 * 04/05/2015
 
+***
+
 ### Resultado do Teste
 * Passed
 
@@ -984,6 +1013,8 @@ que o campo é obrigatório.
 
 ### Data do Teste
 * 04/05/2015
+
+***
 
 ### Resultado do Teste
 * Passed
@@ -1048,6 +1079,7 @@ que o campo é obrigatório.
 ### Data do Teste
 * 04/05/2015
 
+***
 
 ### Resultado do Teste
 * Passed
@@ -1112,6 +1144,7 @@ nenhuma das opções se o usuário não for administrador
 ### Data do Teste
 * 04/05/2015
 
+***
 
 ### Resultado do Teste
 * Passed
@@ -1176,13 +1209,13 @@ que o campo é obrigatório.
 ### Data do Teste
 * 04/05/2015
 
+***
 
 ### Resultado do Teste
 * Passed
 
 ### Nome do Testador
 * Siliqua
-
 
 ### SPRINT/RELEASE
 * 0802
@@ -1242,6 +1275,8 @@ sistema./ **RESULTADO ESPERADO:** Mensagem do sistema informando que nenhuma dec
 
 ### Data do Teste
 * 04/05/2015
+
+***
 
 ### Resultado do Teste
 * Passed
@@ -1306,6 +1341,8 @@ que o campo é obrigatório.
 ### Data do Teste
 * 04/05/2015
 
+***
+
 ### Resultado do Teste
 * Passed
 
@@ -1368,6 +1405,8 @@ que o campo é obrigatório.
 
 ### Data do Teste
 * 04/05/2015
+
+***
 
 ### Resultado do Teste
 * Passed
@@ -1432,6 +1471,7 @@ que o campo é obrigatório.
 ### Data do Teste
 * 04/05/2015
 
+***
 
 ### Resultado do Teste
 * Passed
@@ -1494,6 +1534,8 @@ que o campo é obrigatório.
 ### Data do Teste
 * 04/05/2015
 
+***
+
 ### Resultado do Teste
 * Passed
 
@@ -1555,6 +1597,9 @@ que o campo é obrigatório.
 
 ### Data do Teste
 * 04/05/2015
+
+***
+
 ### Resultado do Teste
 * Passed
 
