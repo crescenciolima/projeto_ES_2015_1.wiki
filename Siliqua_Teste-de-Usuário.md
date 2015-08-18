@@ -56,7 +56,20 @@
 
 ### Data do Teste
 * 01/08/2015
+
 ***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 0901
+
+### Data do Teste
+* 14/08/2015
 
 ***
 # SISTEMA: SILIQUA
@@ -121,7 +134,21 @@
 
 ### Data do Teste
 * 01/08/2015
-******
+
+***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 0901
+
+### Data do Teste
+* 14/08/2015
+
 
 ***
 # SISTEMA: SILIQUA
@@ -186,7 +213,20 @@ a exclusão.
 
 ### Data do Teste
 * 01/08/2015
-******
+
+***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 0901
+
+### Data do Teste
+* 14/08/2015
 
 ***
 # SISTEMA: SILIQUA
@@ -249,7 +289,20 @@ a exclusão.
 
 ### Data do Teste
 * 01/08/2015
-******
+
+***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 0901
+
+### Data do Teste
+* 14/08/2015
 
 ***
 # SISTEMA: SILIQUA
@@ -314,7 +367,20 @@ a exclusão.
 
 ### Data do Teste
 * 01/08/2015
-******
+
+***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 0901
+
+### Data do Teste
+* 14/08/2015
 
 ***
 # SISTEMA: SILIQUA
@@ -379,7 +445,20 @@ a exclusão.
 
 ### Data do Teste
 * 01/08/2015
-******
+
+***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 0901
+
+### Data do Teste
+* 14/08/2015
 
 ***
 # SISTEMA: SILIQUA
@@ -443,7 +522,20 @@ que o campo é obrigatório.
 
 ### Data do Teste
 * 01/08/2015
-******
+
+***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 0901
+
+### Data do Teste
+* 14/08/2015
 
 ***
 # SISTEMA: SILIQUA
@@ -509,7 +601,20 @@ que o campo é obrigatório.
 
 ### Data do Teste
 * 01/08/2015
-******
+
+***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 0901
+
+### Data do Teste
+* 14/08/2015
 
 ***
 # SISTEMA: SILIQUA
@@ -574,7 +679,20 @@ nenhuma das opções se o usuário não for administrador
 
 ### Data do Teste
 * 01/08/2015
-******
+
+***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 0901
+
+### Data do Teste
+* 14/08/2015
 
 ***
 # SISTEMA: SILIQUA
@@ -638,7 +756,20 @@ que o campo é obrigatório.
 
 ### Data do Teste
 * 01/08/2015
-******
+
+***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 0901
+
+### Data do Teste
+* 14/08/2015
 
 ***
 # SISTEMA: SILIQUA
@@ -704,7 +835,20 @@ que o campo é obrigatório.
 
 ### Data do Teste
 * 01/08/2015
-******
+
+***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 0901
+
+### Data do Teste
+* 14/08/2015
 
 ***
 # SISTEMA: SILIQUA
@@ -769,7 +913,20 @@ nenhuma das opções se o usuário não for administrador
 
 ### Data do Teste
 * 01/08/2015
-******
+
+***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 0901
+
+### Data do Teste
+* 14/08/2015
 
 ***
 # SISTEMA: SILIQUA
@@ -833,7 +990,20 @@ que o campo é obrigatório.
 
 ### Data do Teste
 * 01/08/2015
-******
+
+***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 0901
+
+### Data do Teste
+* 14/08/2015
 
 ***
 # SISTEMA: SILIQUA
@@ -899,7 +1069,20 @@ que o campo é obrigatório.
 
 ### Data do Teste
 * 01/08/2015
-******
+
+***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 0901
+
+### Data do Teste
+* 14/08/2015
 
 ***
 # SISTEMA: SILIQUA
@@ -964,7 +1147,20 @@ nenhuma das opções se o usuário não for administrador
 
 ### Data do Teste
 * 01/08/2015
-******
+
+***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 0901
+
+### Data do Teste
+* 14/08/2015
 
 ***
 # SISTEMA: SILIQUA
@@ -1028,7 +1224,20 @@ que o campo é obrigatório.
 
 ### Data do Teste
 * 01/08/2015
-******
+
+***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 0901
+
+### Data do Teste
+* 14/08/2015
 
 ***
 # SISTEMA: SILIQUA
@@ -1093,7 +1302,20 @@ que o campo é obrigatório.
 
 ### Data do Teste
 * 01/08/2015
-******
+
+***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 0901
+
+### Data do Teste
+* 14/08/2015
 
 ***
 # SISTEMA: SILIQUA
@@ -1158,7 +1380,20 @@ nenhuma das opções se o usuário não for administrador
 
 ### Data do Teste
 * 01/08/2015
-******
+
+***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 0901
+
+### Data do Teste
+* 14/08/2015
 
 ***
 # SISTEMA: SILIQUA
@@ -1222,7 +1457,20 @@ que o campo é obrigatório.
 
 ### Data do Teste
 * 01/08/2015
-******
+
+***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 0901
+
+### Data do Teste
+* 14/08/2015
 
 ***
 # SISTEMA: SILIQUA
@@ -1290,7 +1538,20 @@ sistema./ **RESULTADO ESPERADO:** Mensagem do sistema informando que nenhuma dec
 
 ### Data do Teste
 * 01/08/2015
-******
+
+***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 0901
+
+### Data do Teste
+* 14/08/2015
 
 ***
 # SISTEMA: SILIQUA
@@ -1355,7 +1616,20 @@ que o campo é obrigatório.
 
 ### Data do Teste
 * 01/08/2015
-******
+
+***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 0901
+
+### Data do Teste
+* 14/08/2015
 
 ***
 # SISTEMA: SILIQUA
@@ -1420,7 +1694,20 @@ que o campo é obrigatório.
 
 ### Data do Teste
 * 01/08/2015
-******
+
+***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 0901
+
+### Data do Teste
+* 14/08/2015
 
 ***
 # SISTEMA: SILIQUA
@@ -1485,7 +1772,20 @@ que o campo é obrigatório.
 
 ### Data do Teste
 * 01/08/2015
-******
+
+***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 0901
+
+### Data do Teste
+* 14/08/2015
 
 ***
 # SISTEMA: SILIQUA
@@ -1548,7 +1848,20 @@ que o campo é obrigatório.
 
 ### Data do Teste
 * 01/08/2015
-******
+
+***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 0901
+
+### Data do Teste
+* 14/08/2015
 
 ***
 # SISTEMA: SILIQUA
@@ -1612,4 +1925,17 @@ que o campo é obrigatório.
 
 ### Data do Teste
 * 01/08/2015
+***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 0901
+
+### Data do Teste
+* 14/08/2015
 ***
