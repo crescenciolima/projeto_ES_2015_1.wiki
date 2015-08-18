@@ -59,6 +59,21 @@
 
 ### Data do Teste
 * 01/08/2015
+
+***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 0901
+
+### Data do Teste
+* 14/08/2015
+
 ***
 
 # SISTEMA: SILIQUA
@@ -116,6 +131,20 @@
 
 ### Data do Teste
 * 01/08/2015
+
+***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 0901
+
+### Data do Teste
+* 14/08/2015
 
 ***
 
@@ -178,6 +207,20 @@
 * 01/08/2015
 
 ***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 0901
+
+### Data do Teste
+* 14/08/2015
+
+***
 
 # SISTEMA: SILIQUA
 #### MÓDULO: BANCO DE DADOS
@@ -237,6 +280,21 @@
 
 ### Data do Teste
 * 01/08/2015
+
+***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 0901
+
+### Data do Teste
+* 14/08/2015
+
 ***
 
 # SISTEMA: SILIQUA
@@ -297,6 +355,21 @@
 
 ### Data do Teste
 * 01/08/2015
+
+***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 0901
+
+### Data do Teste
+* 14/08/2015
+
 ***
 
 # SISTEMA: SILIQUA
@@ -357,6 +430,21 @@
 
 ### Data do Teste
 * 01/08/2015
+
+***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 0901
+
+### Data do Teste
+* 14/08/2015
+
 ***
 
 # SISTEMA: SILIQUA
@@ -565,6 +653,21 @@
 
 ### Data do Teste
 * 01/08/2015
+
+***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 0901
+
+### Data do Teste
+* 14/08/2015
+
 ***
 
 # SISTEMA: SILIQUA
@@ -625,6 +728,21 @@ campos. / **RESULTADO ESPERADO:** É retornada uma resposta com o código de sta
 
 ### Data do Teste
 * 01/08/2015
+
+***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 0901
+
+### Data do Teste
+* 14/08/2015
+
 ***
 
 # SISTEMA: SILIQUA
@@ -687,6 +805,20 @@ campos. / **RESULTADO ESPERADO:** É retornada uma resposta com o código de sta
 * 01/08/2015
 
 ***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 0901
+
+### Data do Teste
+* 14/08/2015
+
+***
 
 # SISTEMA: SILIQUA
 #### MÓDULO: ADMINISTRADOR
@@ -747,6 +879,20 @@ campos. / **RESULTADO ESPERADO:** É retornada uma resposta com o código de sta
 * 01/08/2015
 
 ***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 0901
+
+### Data do Teste
+* 14/08/2015
+
+***
 
 
 # SISTEMA: SILIQUA
@@ -805,6 +951,21 @@ campos. / **RESULTADO ESPERADO:** É retornada uma resposta com o código de sta
 
 ### Data do Teste
 * 01/08/2015
+
+***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 0901
+
+### Data do Teste
+* 14/08/2015
+
 ***
 
 # SISTEMA: SILIQUA
@@ -863,6 +1024,21 @@ campos. / **RESULTADO ESPERADO:** É retornada uma resposta com o código de sta
 
 ### Data do Teste
 * 01/08/2015
+
+***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 0901
+
+### Data do Teste
+* 14/08/2015
+
 ***
 
 # SISTEMA: SILIQUA
@@ -922,4 +1098,18 @@ campos. / **RESULTADO ESPERADO:** É retornada uma resposta com o código de sta
 
 ### Data do Teste
 * 01/08/2015
+
+***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 0901
+
+### Data do Teste
+* 14/08/2015
 ***
