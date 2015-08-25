@@ -1,4 +1,4 @@
-### Introdução
+### Análise de Impacto na junção dos módulos
 
 Esse documento visa mostrar a análise de impacto realizada pelos 3 times antes da junção dos módulos.
 
