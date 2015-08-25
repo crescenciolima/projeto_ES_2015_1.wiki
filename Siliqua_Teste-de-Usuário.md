@@ -72,6 +72,20 @@
 * 14/08/2015
 
 ***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 010
+
+### Data do Teste
+* 23/08/2015
+
+***
 # SISTEMA: SILIQUA
 #### MÓDULO: ADMINISTRADOR.
 #### OBJETIVO: Testar as funcionalidades ligadas ao administrador do sistema.
@@ -149,6 +163,19 @@
 ### Data do Teste
 * 14/08/2015
 
+***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 010
+
+### Data do Teste
+* 23/08/2015
 
 ***
 # SISTEMA: SILIQUA
@@ -229,6 +256,20 @@ a exclusão.
 * 14/08/2015
 
 ***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 010
+
+### Data do Teste
+* 23/08/2015
+
+***
 # SISTEMA: SILIQUA
 #### MÓDULO: ADMINISTRADOR.
 #### OBJETIVO: Testar as funcionalidades ligadas ao administrador do sistema.
@@ -303,6 +344,20 @@ a exclusão.
 
 ### Data do Teste
 * 14/08/2015
+
+***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 010
+
+### Data do Teste
+* 23/08/2015
 
 ***
 # SISTEMA: SILIQUA
@@ -383,6 +438,20 @@ a exclusão.
 * 14/08/2015
 
 ***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 010
+
+### Data do Teste
+* 23/08/2015
+
+***
 # SISTEMA: SILIQUA
 #### MÓDULO: ADMINISTRADOR.
 #### OBJETIVO: Testar as funcionalidades ligadas ao administrador do sistema.
@@ -461,6 +530,20 @@ a exclusão.
 * 14/08/2015
 
 ***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 010
+
+### Data do Teste
+* 23/08/2015
+
+***
 # SISTEMA: SILIQUA
 #### MÓDULO: ADMINISTRADOR.
 #### OBJETIVO: Testar as funcionalidades ligadas ao administrador do sistema.
@@ -536,6 +619,20 @@ que o campo é obrigatório.
 
 ### Data do Teste
 * 14/08/2015
+
+***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 010
+
+### Data do Teste
+* 23/08/2015
 
 ***
 # SISTEMA: SILIQUA
@@ -617,6 +714,20 @@ que o campo é obrigatório.
 * 14/08/2015
 
 ***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 010
+
+### Data do Teste
+* 23/08/2015
+
+***
 # SISTEMA: SILIQUA
 #### MÓDULO: ADMINISTRADOR.
 #### OBJETIVO: Testar as funcionalidades ligadas ao administrador do sistema.
@@ -695,6 +806,20 @@ nenhuma das opções se o usuário não for administrador
 * 14/08/2015
 
 ***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 010
+
+### Data do Teste
+* 23/08/2015
+
+***
 # SISTEMA: SILIQUA
 #### MÓDULO: ADMINISTRADOR.
 #### OBJETIVO: Testar as funcionalidades ligadas ao administrador do sistema.
@@ -770,6 +895,20 @@ que o campo é obrigatório.
 
 ### Data do Teste
 * 14/08/2015
+
+***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 010
+
+### Data do Teste
+* 23/08/2015
 
 ***
 # SISTEMA: SILIQUA
@@ -851,6 +990,20 @@ que o campo é obrigatório.
 * 14/08/2015
 
 ***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 010
+
+### Data do Teste
+* 23/08/2015
+
+***
 # SISTEMA: SILIQUA
 #### MÓDULO: ADMINISTRADOR.
 #### OBJETIVO: Testar as funcionalidades ligadas ao administrador do sistema.
@@ -929,6 +1082,20 @@ nenhuma das opções se o usuário não for administrador
 * 14/08/2015
 
 ***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 010
+
+### Data do Teste
+* 23/08/2015
+
+***
 # SISTEMA: SILIQUA
 #### MÓDULO: ADMINISTRADOR.
 #### OBJETIVO: Testar as funcionalidades ligadas ao administrador do sistema.
@@ -1004,6 +1171,20 @@ que o campo é obrigatório.
 
 ### Data do Teste
 * 14/08/2015
+
+***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 010
+
+### Data do Teste
+* 23/08/2015
 
 ***
 # SISTEMA: SILIQUA
@@ -1085,6 +1266,20 @@ que o campo é obrigatório.
 * 14/08/2015
 
 ***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 010
+
+### Data do Teste
+* 23/08/2015
+
+***
 # SISTEMA: SILIQUA
 #### MÓDULO: ADMINISTRADOR.
 #### OBJETIVO: Testar as funcionalidades ligadas ao administrador do sistema.
@@ -1161,6 +1356,20 @@ nenhuma das opções se o usuário não for administrador
 
 ### Data do Teste
 * 14/08/2015
+
+***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 010
+
+### Data do Teste
+* 23/08/2015
 
 ***
 # SISTEMA: SILIQUA
@@ -1240,6 +1449,20 @@ que o campo é obrigatório.
 * 14/08/2015
 
 ***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 010
+
+### Data do Teste
+* 23/08/2015
+
+***
 # SISTEMA: SILIQUA
 #### MÓDULO: ADMINISTRADOR.
 #### OBJETIVO: Testar as funcionalidades ligadas ao administrador do sistema.
@@ -1316,6 +1539,20 @@ que o campo é obrigatório.
 
 ### Data do Teste
 * 14/08/2015
+
+***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 010
+
+### Data do Teste
+* 23/08/2015
 
 ***
 # SISTEMA: SILIQUA
@@ -1396,6 +1633,20 @@ nenhuma das opções se o usuário não for administrador
 * 14/08/2015
 
 ***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 010
+
+### Data do Teste
+* 23/08/2015
+
+***
 # SISTEMA: SILIQUA
 #### MÓDULO: ADMINISTRADOR.
 #### OBJETIVO: Testar as funcionalidades ligadas ao administrador do sistema.
@@ -1471,6 +1722,20 @@ que o campo é obrigatório.
 
 ### Data do Teste
 * 14/08/2015
+
+***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 010
+
+### Data do Teste
+* 23/08/2015
 
 ***
 # SISTEMA: SILIQUA
@@ -1554,6 +1819,20 @@ sistema./ **RESULTADO ESPERADO:** Mensagem do sistema informando que nenhuma dec
 * 14/08/2015
 
 ***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 010
+
+### Data do Teste
+* 23/08/2015
+
+***
 # SISTEMA: SILIQUA
 #### MÓDULO: VISUALIZAÇÃO.
 #### OBJETIVO: Testar as funcionalidades ligadas as views do sistema.
@@ -1630,6 +1909,20 @@ que o campo é obrigatório.
 
 ### Data do Teste
 * 14/08/2015
+
+***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 010
+
+### Data do Teste
+* 23/08/2015
 
 ***
 # SISTEMA: SILIQUA
@@ -1710,6 +2003,20 @@ que o campo é obrigatório.
 * 14/08/2015
 
 ***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 010
+
+### Data do Teste
+* 23/08/2015
+
+***
 # SISTEMA: SILIQUA
 #### MÓDULO: VISUALIZAÇÃO.
 #### OBJETIVO: Testar as funcionalidades ligadas as views do sistema.
@@ -1788,6 +2095,20 @@ que o campo é obrigatório.
 * 14/08/2015
 
 ***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 010
+
+### Data do Teste
+* 23/08/2015
+
+***
 # SISTEMA: SILIQUA
 #### MÓDULO: VISUALIZAÇÃO.
 #### OBJETIVO: Testar a geração de PDF.
@@ -1864,6 +2185,20 @@ que o campo é obrigatório.
 * 14/08/2015
 
 ***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 010
+
+### Data do Teste
+* 23/08/2015
+
+***
 # SISTEMA: SILIQUA
 #### MÓDULO: SISTEMA DE RECOMENDAÇÃO.
 #### OBJETIVO: Testar as funcionalidades ligadas as views do sistema.
@@ -1938,4 +2273,18 @@ que o campo é obrigatório.
 
 ### Data do Teste
 * 14/08/2015
+
+***
+### Resultado do Teste
+* Passed
+
+### Nome do Testador
+* Siliqua
+
+
+### SPRINT/RELEASE
+* 010
+
+### Data do Teste
+* 23/08/2015
 ***
